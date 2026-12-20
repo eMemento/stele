@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+._*
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Editoren
+.vscode/
+.idea/
+*.swp
+*~
+
+# Werkzeuge und lokale Einstellungen
+.claude/
+node_modules/
+.env
+.env.*
+*.log
