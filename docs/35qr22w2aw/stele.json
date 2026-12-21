@@ -1,0 +1,63 @@
+{
+  "adresse": "https://ememen.to/stele/35qr22w2aw/",
+  "id": "35qr22w2aw",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Maria Sibylla Merian",
+    "en": "Maria Sibylla Merian"
+  },
+  "sortiert": {
+    "de": "Merian, Maria Sibylla",
+    "en": "Merian, Maria Sibylla"
+  },
+  "geburtsjahr_auswahl": 1647,
+  "zeile": {
+    "de": "Naturforscherin und Künstlerin",
+    "en": "Naturalist and artist"
+  },
+  "geboren": {
+    "zeit": "+1647-04-02T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Frankfurt am Main",
+      "en": "Frankfurt",
+      "wikidata": "Q1794"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1717-01-13T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Amsterdam",
+      "en": "Amsterdam",
+      "wikidata": "Q727"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q62530",
+    "gnd": "118581082",
+    "viaf": "106967757"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2584060059,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Bildnis der Maria Sibylla Merian, 1679.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Bildnis_der_Maria_Sibylla_Merian,_1679.jpg",
+    "urheber": "Jacob Marrel",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

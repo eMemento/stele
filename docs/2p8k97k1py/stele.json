@@ -1,0 +1,63 @@
+{
+  "adresse": "https://ememen.to/stele/2p8k97k1py/",
+  "id": "2p8k97k1py",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Jane Austen",
+    "en": "Jane Austen"
+  },
+  "sortiert": {
+    "de": "Austen, Jane",
+    "en": "Austen, Jane"
+  },
+  "geburtsjahr_auswahl": 1775,
+  "zeile": {
+    "de": "Schriftstellerin",
+    "en": "Novelist"
+  },
+  "geboren": {
+    "zeit": "+1775-12-16T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Steventon",
+      "en": "Steventon",
+      "wikidata": "Q1231836"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1817-07-18T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Winchester",
+      "en": "Winchester",
+      "wikidata": "Q172157"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q36322",
+    "gnd": "118505173",
+    "viaf": "102333412"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2583754978,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "CassandraAusten-JaneAusten(c.1810) hires.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:CassandraAusten-JaneAusten(c.1810)_hires.jpg",
+    "urheber": "Cassandra Austen",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

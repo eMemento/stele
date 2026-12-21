@@ -1,0 +1,62 @@
+{
+  "id": "exjsac1kxa",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Omar Khayyām",
+    "en": "Omar Khayyám"
+  },
+  "sortiert": {
+    "de": "Khayyam, Omar",
+    "en": "Khayyam, Omar"
+  },
+  "geburtsjahr_auswahl": 1048,
+  "zeile": {
+    "de": "Mathematiker, Astronom und Dichter",
+    "en": "Mathematician, astronomer and poet"
+  },
+  "geboren": {
+    "zeit": "+1048-05-18T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "julianisch",
+    "um": false,
+    "ort": {
+      "de": "Nischapur",
+      "en": "Nishapur",
+      "wikidata": "Q131350"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1131-12-04T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "julianisch",
+    "um": false,
+    "ort": {
+      "de": "Nischapur",
+      "en": "Nishapur",
+      "wikidata": "Q131350"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q35900",
+    "gnd": "118736302",
+    "viaf": "100210377"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2584641721,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Omar Khayyam2.JPG",
+    "seite": "https://commons.wikimedia.org/wiki/File:Omar_Khayyam2.JPG",
+    "urheber": "The original uploader was Atilin at French Wikipedia.",
+    "lizenz": "CC BY-SA 3.0",
+    "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "gemeinfrei": false,
+    "abgerufen": "2026-12-21"
+  }
+}

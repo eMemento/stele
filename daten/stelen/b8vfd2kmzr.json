@@ -1,0 +1,62 @@
+{
+  "id": "b8vfd2kmzr",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Baruch de Spinoza",
+    "en": "Baruch Spinoza"
+  },
+  "sortiert": {
+    "de": "Spinoza, Baruch de",
+    "en": "Spinoza, Baruch"
+  },
+  "geburtsjahr_auswahl": 1632,
+  "zeile": {
+    "de": "Philosoph",
+    "en": "Philosopher"
+  },
+  "geboren": {
+    "zeit": "+1632-11-24T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Amsterdam",
+      "en": "Amsterdam",
+      "wikidata": "Q727"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1677-02-21T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Den Haag",
+      "en": "The Hague",
+      "wikidata": "Q36600"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q35802",
+    "gnd": "118616242",
+    "viaf": "22149024"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2582170296,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Spinoza.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Spinoza.jpg",
+    "urheber": "anonymous",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

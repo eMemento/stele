@@ -1,0 +1,62 @@
+{
+  "id": "pvf3m7bjpe",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Hafis",
+    "en": "Hafez"
+  },
+  "sortiert": {
+    "de": "Hafis",
+    "en": "Hafez"
+  },
+  "geburtsjahr_auswahl": 1315,
+  "zeile": {
+    "de": "Dichter",
+    "en": "Poet"
+  },
+  "geboren": {
+    "zeit": "+1325-00-00T00:00:00Z",
+    "genauigkeit": 9,
+    "kalender": "gregorianisch",
+    "um": true,
+    "ort": {
+      "de": "Schiras",
+      "en": "Shiraz",
+      "wikidata": "Q6397066"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1389-00-00T00:00:00Z",
+    "genauigkeit": 9,
+    "kalender": "julianisch",
+    "um": false,
+    "ort": {
+      "de": "Schiras",
+      "en": "Shiraz",
+      "wikidata": "Q6397066"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q6240",
+    "gnd": "118544632",
+    "viaf": "56731778"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2582920453,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Hafiz at a party (detail). Divan of Hafez, 1570, Shiraz (BNF Suppl. persan 1477).jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Hafiz_at_a_party_(detail)._Divan_of_Hafez,_1570,_Shiraz_(BNF_Suppl._persan_1477).jpg",
+    "urheber": "1570 author, Shiraz",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

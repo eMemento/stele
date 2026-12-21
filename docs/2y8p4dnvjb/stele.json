@@ -1,0 +1,63 @@
+{
+  "adresse": "https://ememen.to/stele/2y8p4dnvjb/",
+  "id": "2y8p4dnvjb",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Jean-Jacques Rousseau",
+    "en": "Jean-Jacques Rousseau"
+  },
+  "sortiert": {
+    "de": "Rousseau, Jean-Jacques",
+    "en": "Rousseau, Jean-Jacques"
+  },
+  "geburtsjahr_auswahl": 1712,
+  "zeile": {
+    "de": "Philosoph und Schriftsteller",
+    "en": "Philosopher and writer"
+  },
+  "geboren": {
+    "zeit": "+1712-06-28T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Genf",
+      "en": "Geneva",
+      "wikidata": "Q71"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1778-07-02T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Ermenonville",
+      "en": "Ermenonville",
+      "wikidata": "Q391953"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q6527",
+    "gnd": "118603426",
+    "viaf": "100184045"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2581977206,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Jean-Jacques Rousseau (painted portrait).jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Jean-Jacques_Rousseau_(painted_portrait).jpg",
+    "urheber": "Maurice Quentin de La Tour",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "x196qx5fac",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Erasmus von Rotterdam",
+    "en": "Erasmus"
+  },
+  "sortiert": {
+    "de": "Erasmus von Rotterdam",
+    "en": "Erasmus"
+  },
+  "geburtsjahr_auswahl": 1466,
+  "zeile": {
+    "de": "Humanist und Theologe",
+    "en": "Humanist and theologian"
+  },
+  "geboren": {
+    "zeit": "+1466-10-28T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "julianisch",
+    "um": false,
+    "ort": {
+      "de": "Rotterdam",
+      "en": "Rotterdam",
+      "wikidata": "Q34370"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1536-07-12T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "julianisch",
+    "um": false,
+    "ort": {
+      "de": "Basel",
+      "en": "Basel",
+      "wikidata": "Q78"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q43499",
+    "gnd": "118530666",
+    "viaf": "87673996"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2585085821,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Holbein-erasmus.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Holbein-erasmus.jpg",
+    "urheber": "Hans Holbein the Younger",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

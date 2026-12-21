@@ -1,0 +1,63 @@
+{
+  "adresse": "https://ememen.to/stele/nqxb2nbtcx/",
+  "id": "nqxb2nbtcx",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Dschalal ad-Din ar-Rumi",
+    "en": "Rumi"
+  },
+  "sortiert": {
+    "de": "Rumi",
+    "en": "Rumi"
+  },
+  "geburtsjahr_auswahl": 1207,
+  "zeile": {
+    "de": "Dichter und Mystiker",
+    "en": "Poet and mystic"
+  },
+  "geboren": {
+    "zeit": "+1207-09-30T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Wachsch",
+      "en": "Vakhsh",
+      "wikidata": "Q2064329"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1273-12-17T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Konya",
+      "en": "Konya",
+      "wikidata": "Q79857"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q43347",
+    "gnd": "118716158",
+    "viaf": "98930150"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2584061530,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Mevlana-celaleddin-i-rumi-1.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Mevlana-celaleddin-i-rumi-1.jpg",
+    "urheber": "Unknown author Unknown author",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

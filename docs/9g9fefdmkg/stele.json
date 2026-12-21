@@ -1,0 +1,65 @@
+{
+  "adresse": "https://ememen.to/stele/9g9fefdmkg/",
+  "id": "9g9fefdmkg",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Mirza Ghalib",
+    "en": "Mirza Ghalib"
+  },
+  "sortiert": {
+    "de": "Ghalib, Mirza",
+    "en": "Ghalib, Mirza"
+  },
+  "geburtsjahr_auswahl": 1797,
+  "zeile": {
+    "de": "Dichter",
+    "en": "Poet"
+  },
+  "geboren": {
+    "zeit": "+1797-12-27T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Agra",
+      "en": "Agra",
+      "wikidata": "Q64217566",
+      "ortschaft": true
+    }
+  },
+  "gestorben": {
+    "zeit": "+1869-02-15T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Delhi",
+      "en": "Delhi",
+      "wikidata": "Q15816551",
+      "ortschaft": true
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q107000",
+    "gnd": "118717189",
+    "viaf": "7429542"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2565598382,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Mirza Ghalib photograph 3.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Mirza_Ghalib_photograph_3.jpg",
+    "urheber": "Unknown author Unknown author",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

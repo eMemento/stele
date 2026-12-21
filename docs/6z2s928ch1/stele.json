@@ -1,0 +1,63 @@
+{
+  "adresse": "https://ememen.to/stele/6z2s928ch1/",
+  "id": "6z2s928ch1",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Immanuel Kant",
+    "en": "Immanuel Kant"
+  },
+  "sortiert": {
+    "de": "Kant, Immanuel",
+    "en": "Kant, Immanuel"
+  },
+  "geburtsjahr_auswahl": 1724,
+  "zeile": {
+    "de": "Philosoph",
+    "en": "Philosopher"
+  },
+  "geboren": {
+    "zeit": "+1724-04-22T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Königsberg",
+      "en": "Königsberg",
+      "wikidata": "Q4120832"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1804-02-12T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Königsberg",
+      "en": "Königsberg",
+      "wikidata": "Q4120832"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q9312",
+    "gnd": "118559796",
+    "viaf": "82088490"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2582815798,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Immanuel Kant - Gemaelde 2.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Immanuel_Kant_-_Gemaelde_2.jpg",
+    "urheber": "Becker",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

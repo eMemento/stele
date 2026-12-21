@@ -1,0 +1,63 @@
+{
+  "id": "7cf3ee79jg",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Kate Sheppard",
+    "en": "Kate Sheppard"
+  },
+  "sortiert": {
+    "de": "Sheppard, Kate",
+    "en": "Sheppard, Kate"
+  },
+  "geburtsjahr_auswahl": 1847,
+  "zeile": {
+    "de": "Frauenrechtlerin",
+    "en": "Suffragist"
+  },
+  "geboren": {
+    "zeit": "+1847-03-10T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Liverpool",
+      "en": "Liverpool",
+      "wikidata": "Q24826"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1934-07-13T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Christchurch",
+      "en": "Christchurch",
+      "wikidata": "Q7322943",
+      "ortschaft": true
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q455072",
+    "gnd": "1028855079",
+    "viaf": "21351976"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2574508911,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Mrs. K. W. Sheppard (cropped).jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Mrs._K._W._Sheppard_(cropped).jpg",
+    "urheber": "Internet Archive identifier: outlinesofwomens00smit",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

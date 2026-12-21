@@ -1,0 +1,63 @@
+{
+  "adresse": "https://ememen.to/stele/aqs3ng74px/",
+  "id": "aqs3ng74px",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Ibn Battuta",
+    "en": "Ibn Battuta"
+  },
+  "sortiert": {
+    "de": "Ibn Battuta",
+    "en": "Ibn Battuta"
+  },
+  "geburtsjahr_auswahl": 1304,
+  "zeile": {
+    "de": "Gelehrter und Weltreisender",
+    "en": "Scholar and traveller"
+  },
+  "geboren": {
+    "zeit": "+1304-02-24T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "julianisch",
+    "um": false,
+    "ort": {
+      "de": "Tanger",
+      "en": "Tangier",
+      "wikidata": "Q126148"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1368-00-00T00:00:00Z",
+    "genauigkeit": 9,
+    "kalender": "julianisch",
+    "um": true,
+    "ort": {
+      "de": "Fès",
+      "en": "Fez",
+      "wikidata": "Q80985"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q7331",
+    "gnd": "118639765",
+    "viaf": "90635782"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2574253822,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Bust of Ibn Battuta at Ibn Battuta museum.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Bust_of_Ibn_Battuta_at_Ibn_Battuta_museum.jpg",
+    "urheber": "Ideophagous",
+    "lizenz": "CC BY-SA 4.0",
+    "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "gemeinfrei": false,
+    "abgerufen": "2026-12-21"
+  }
+}

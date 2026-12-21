@@ -1,0 +1,62 @@
+{
+  "id": "2yaqk3jb2f",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Christine de Pizan",
+    "en": "Christine de Pizan"
+  },
+  "sortiert": {
+    "de": "Christine de Pizan",
+    "en": "Christine de Pizan"
+  },
+  "geburtsjahr_auswahl": 1364,
+  "zeile": {
+    "de": "Schriftstellerin",
+    "en": "Writer"
+  },
+  "geboren": {
+    "zeit": "+1364-09-11T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "julianisch",
+    "um": false,
+    "ort": {
+      "de": "Venedig",
+      "en": "Venice",
+      "wikidata": "Q641"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1430-00-00T00:00:00Z",
+    "genauigkeit": 9,
+    "kalender": "julianisch",
+    "um": false,
+    "ort": {
+      "de": "Poissy",
+      "en": "Poissy",
+      "wikidata": "Q457"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q234816",
+    "gnd": "118520644",
+    "viaf": "100188547"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2573858033,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Christine de Pisan - cathedra.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Christine_de_Pisan_-_cathedra.jpg",
+    "urheber": "photography The British Library Board, Harley 4431, f.259v",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

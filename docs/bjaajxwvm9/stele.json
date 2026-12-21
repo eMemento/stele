@@ -1,0 +1,63 @@
+{
+  "adresse": "https://ememen.to/stele/bjaajxwvm9/",
+  "id": "bjaajxwvm9",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Giotto di Bondone",
+    "en": "Giotto"
+  },
+  "sortiert": {
+    "de": "Giotto",
+    "en": "Giotto"
+  },
+  "geburtsjahr_auswahl": 1267,
+  "zeile": {
+    "de": "Maler und Baumeister",
+    "en": "Painter and architect"
+  },
+  "geboren": {
+    "zeit": "+1267-01-01T00:00:00Z",
+    "genauigkeit": 9,
+    "kalender": "julianisch",
+    "um": false,
+    "ort": {
+      "de": "Vicchio",
+      "en": "Vicchio",
+      "wikidata": "Q82880"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1337-01-08T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "julianisch",
+    "um": false,
+    "ort": {
+      "de": "Florenz",
+      "en": "Florence",
+      "wikidata": "Q2044"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q7814",
+    "gnd": "118539477",
+    "viaf": "27073355"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2580935786,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Uffizi Giotto.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Uffizi_Giotto.jpg",
+    "urheber": "Original uploader was Frieda at it.wikipedia",
+    "lizenz": "CC BY-SA 3.0",
+    "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "gemeinfrei": false,
+    "abgerufen": "2026-12-21"
+  }
+}

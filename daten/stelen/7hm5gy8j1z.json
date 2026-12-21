@@ -1,0 +1,63 @@
+{
+  "id": "7hm5gy8j1z",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Alan Turing",
+    "en": "Alan Turing"
+  },
+  "sortiert": {
+    "de": "Turing, Alan",
+    "en": "Turing, Alan"
+  },
+  "geburtsjahr_auswahl": 1912,
+  "zeile": {
+    "de": "Mathematiker und Informatiker",
+    "en": "Mathematician and computer scientist"
+  },
+  "geboren": {
+    "zeit": "+1912-06-23T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "London",
+      "en": "London",
+      "wikidata": "Q122744",
+      "ortschaft": true
+    }
+  },
+  "gestorben": {
+    "zeit": "+1954-06-07T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Wilmslow",
+      "en": "Wilmslow",
+      "wikidata": "Q2011497"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q7251",
+    "gnd": "118802976",
+    "viaf": "41887917"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2582175169,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Alan Turing (1951) (crop).jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Alan_Turing_(1951)_(crop).jpg",
+    "urheber": "Elliott & Fry",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "g4e278az5m",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Charlie Chaplin",
+    "en": "Charlie Chaplin"
+  },
+  "sortiert": {
+    "de": "Chaplin, Charlie",
+    "en": "Chaplin, Charlie"
+  },
+  "geburtsjahr_auswahl": 1889,
+  "zeile": {
+    "de": "Schauspieler und Regisseur",
+    "en": "Actor and filmmaker"
+  },
+  "geboren": {
+    "zeit": "+1889-04-16T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "London",
+      "en": "London",
+      "wikidata": "Q1231883",
+      "ortschaft": true
+    }
+  },
+  "gestorben": {
+    "zeit": "+1977-12-25T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Corsier-sur-Vevey",
+      "en": "Corsier-sur-Vevey",
+      "wikidata": "Q57110"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q882",
+    "gnd": "118520113",
+    "viaf": "14767533"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2583644699,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Charlie Chaplin portrait Getty 1739411952.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Charlie_Chaplin_portrait_Getty_1739411952.jpg",
+    "urheber": "Strauss-Peyton Studio",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

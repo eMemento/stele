@@ -1,0 +1,62 @@
+{
+  "id": "dya9h6bgnb",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Johann Wolfgang von Goethe",
+    "en": "Johann Wolfgang von Goethe"
+  },
+  "sortiert": {
+    "de": "Goethe, Johann Wolfgang von",
+    "en": "Goethe, Johann Wolfgang von"
+  },
+  "geburtsjahr_auswahl": 1749,
+  "zeile": {
+    "de": "Dichter und Naturforscher",
+    "en": "Poet and naturalist"
+  },
+  "geboren": {
+    "zeit": "+1749-08-28T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Frankfurt am Main",
+      "en": "Frankfurt",
+      "wikidata": "Q1794"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1832-03-22T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Weimar",
+      "en": "Weimar",
+      "wikidata": "Q3955"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q5879",
+    "gnd": "118540238",
+    "viaf": "24602065"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2582860771,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Goethe (Stieler 1828).jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Goethe_(Stieler_1828).jpg",
+    "urheber": "Joseph Karl Stieler",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

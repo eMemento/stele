@@ -1,0 +1,64 @@
+{
+  "adresse": "https://ememen.to/stele/vkfh3g9z3j/",
+  "id": "vkfh3g9z3j",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Louis Armstrong",
+    "en": "Louis Armstrong"
+  },
+  "sortiert": {
+    "de": "Armstrong, Louis",
+    "en": "Armstrong, Louis"
+  },
+  "geburtsjahr_auswahl": 1901,
+  "zeile": {
+    "de": "Jazztrompeter und Sänger",
+    "en": "Jazz trumpeter and singer"
+  },
+  "geboren": {
+    "zeit": "+1901-08-04T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "New Orleans",
+      "en": "New Orleans",
+      "wikidata": "Q34404"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1971-07-06T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "New York City",
+      "en": "New York City",
+      "wikidata": "Q5172108",
+      "ortschaft": true
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q1779",
+    "gnd": "118504053",
+    "viaf": "195226"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2584443433,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Louis Armstrong restored.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Louis_Armstrong_restored.jpg",
+    "urheber": "World-Telegram staff photographer",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

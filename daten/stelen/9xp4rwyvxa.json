@@ -1,0 +1,62 @@
+{
+  "id": "9xp4rwyvxa",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Nikolaus Kopernikus",
+    "en": "Nicolaus Copernicus"
+  },
+  "sortiert": {
+    "de": "Kopernikus, Nikolaus",
+    "en": "Copernicus, Nicolaus"
+  },
+  "geburtsjahr_auswahl": 1473,
+  "zeile": {
+    "de": "Astronom und Mathematiker",
+    "en": "Astronomer and mathematician"
+  },
+  "geboren": {
+    "zeit": "+1473-02-19T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "julianisch",
+    "um": false,
+    "ort": {
+      "de": "Toruń",
+      "en": "Toruń",
+      "wikidata": "Q47554"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1543-05-24T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "julianisch",
+    "um": false,
+    "ort": {
+      "de": "Frombork",
+      "en": "Frombork",
+      "wikidata": "Q497115"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q619",
+    "gnd": "118565273",
+    "viaf": "71389288"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2584877095,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Nikolaus Kopernikus MOT.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Nikolaus_Kopernikus_MOT.jpg",
+    "urheber": "Unknown author Unknown author",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "adresse": "https://ememen.to/stele/s2wvrm3qgz/",
+  "id": "s2wvrm3qgz",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Vincent van Gogh",
+    "en": "Vincent van Gogh"
+  },
+  "sortiert": {
+    "de": "Gogh, Vincent van",
+    "en": "Gogh, Vincent van"
+  },
+  "geburtsjahr_auswahl": 1853,
+  "zeile": {
+    "de": "Maler",
+    "en": "Painter"
+  },
+  "geboren": {
+    "zeit": "+1853-03-30T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Zundert",
+      "en": "Zundert",
+      "wikidata": "Q9883"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1890-07-29T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Auvers-sur-Oise",
+      "en": "Auvers-sur-Oise",
+      "wikidata": "Q212406"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q5582",
+    "gnd": "118540416",
+    "viaf": "9854560"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2584472473,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Self-portrait - Vincent van Gogh.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Self-portrait_-_Vincent_van_Gogh.jpg",
+    "urheber": "Vincent van Gogh",
+    "lizenz": "CC BY-SA 4.0",
+    "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "gemeinfrei": false,
+    "abgerufen": "2026-12-21"
+  }
+}

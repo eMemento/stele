@@ -1,0 +1,63 @@
+{
+  "adresse": "https://ememen.to/stele/y4bb3mdv71/",
+  "id": "y4bb3mdv71",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Molière",
+    "en": "Molière"
+  },
+  "sortiert": {
+    "de": "Molière",
+    "en": "Molière"
+  },
+  "geburtsjahr_auswahl": 1622,
+  "zeile": {
+    "de": "Dramatiker und Schauspieler",
+    "en": "Playwright and actor"
+  },
+  "geboren": {
+    "zeit": "+1622-01-15T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Paris",
+      "en": "Paris",
+      "wikidata": "Q90"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1673-02-17T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Paris",
+      "en": "Paris",
+      "wikidata": "Q90"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q687",
+    "gnd": "11858331X",
+    "viaf": "2474502"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2584641556,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Pierre Mignard - Portrait de Jean-Baptiste Poquelin dit Molière (1622-1673) - Google Art Project (cropped).jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Pierre_Mignard_-_Portrait_de_Jean-Baptiste_Poquelin_dit_Moli%C3%A8re_(1622-1673)_-_Google_Art_Project_(cropped).jpg",
+    "urheber": "Pierre Mignard I",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

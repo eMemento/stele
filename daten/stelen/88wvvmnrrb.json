@@ -1,0 +1,64 @@
+{
+  "id": "88wvvmnrrb",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Thomas von Aquin",
+    "en": "Thomas Aquinas"
+  },
+  "sortiert": {
+    "de": "Thomas von Aquin",
+    "en": "Thomas Aquinas"
+  },
+  "geburtsjahr_auswahl": 1225,
+  "zeile": {
+    "de": "Philosoph und Theologe",
+    "en": "Philosopher and theologian"
+  },
+  "geboren": {
+    "zeit": "+1225-01-01T00:00:00Z",
+    "genauigkeit": 9,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Roccasecca",
+      "en": "Roccasecca",
+      "wikidata": "Q106766784",
+      "ortschaft": true
+    }
+  },
+  "gestorben": {
+    "zeit": "+1274-03-07T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "julianisch",
+    "um": false,
+    "ort": {
+      "de": "Fossanova",
+      "en": "Fossanova",
+      "wikidata": "Q1775258",
+      "ortschaft": true
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q9438",
+    "gnd": "118622110",
+    "viaf": "100910150"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2581555652,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "St-thomas-aquinasFXD.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:St-thomas-aquinasFXD.jpg",
+    "urheber": "Carlo Crivelli",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

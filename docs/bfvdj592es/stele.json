@@ -1,0 +1,65 @@
+{
+  "adresse": "https://ememen.to/stele/bfvdj592es/",
+  "id": "bfvdj592es",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Hannah Arendt",
+    "en": "Hannah Arendt"
+  },
+  "sortiert": {
+    "de": "Arendt, Hannah",
+    "en": "Arendt, Hannah"
+  },
+  "geburtsjahr_auswahl": 1906,
+  "zeile": {
+    "de": "Politische Denkerin",
+    "en": "Political theorist"
+  },
+  "geboren": {
+    "zeit": "+1906-10-14T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Hannover",
+      "en": "Hanover",
+      "wikidata": "Q18023391",
+      "ortschaft": true
+    }
+  },
+  "gestorben": {
+    "zeit": "+1975-12-04T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "New York City",
+      "en": "New York City",
+      "wikidata": "Q429687",
+      "ortschaft": true
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q60025",
+    "gnd": "11850391X",
+    "viaf": "105151053"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2584936055,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Hannah Arendt auf dem 1. Kulturkritikerkongress, Barbara Niggl Radloff, FM-2019-1-5-9-16 (cropped).jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Hannah_Arendt_auf_dem_1._Kulturkritikerkongress,_Barbara_Niggl_Radloff,_FM-2019-1-5-9-16_(cropped).jpg",
+    "urheber": "Barbara Niggl Radloff",
+    "lizenz": "CC BY-SA 4.0",
+    "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "gemeinfrei": false,
+    "abgerufen": "2026-12-21"
+  }
+}

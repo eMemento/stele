@@ -1,0 +1,62 @@
+{
+  "id": "gbmmc89218",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Johannes Kepler",
+    "en": "Johannes Kepler"
+  },
+  "sortiert": {
+    "de": "Kepler, Johannes",
+    "en": "Kepler, Johannes"
+  },
+  "geburtsjahr_auswahl": 1571,
+  "zeile": {
+    "de": "Astronom und Mathematiker",
+    "en": "Astronomer and mathematician"
+  },
+  "geboren": {
+    "zeit": "+1571-12-27T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "julianisch",
+    "um": false,
+    "ort": {
+      "de": "Weil der Stadt",
+      "en": "Weil der Stadt",
+      "wikidata": "Q505147"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1630-11-15T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Regensburg",
+      "en": "Regensburg",
+      "wikidata": "Q2978"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q8963",
+    "gnd": "118561448",
+    "viaf": "41842150"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2582882338,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Johannes Kepler by Hans von Aachen.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Johannes_Kepler_by_Hans_von_Aachen.jpg",
+    "urheber": "Hans von Aachen",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "2cqa09br37",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Frédéric Chopin",
+    "en": "Frédéric Chopin"
+  },
+  "sortiert": {
+    "de": "Chopin, Frédéric",
+    "en": "Chopin, Frédéric"
+  },
+  "geburtsjahr_auswahl": 1810,
+  "zeile": {
+    "de": "Komponist und Pianist",
+    "en": "Composer and pianist"
+  },
+  "geboren": {
+    "zeit": "+1810-03-01T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Żelazowa Wola",
+      "en": "Żelazowa Wola",
+      "wikidata": "Q393087"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1849-10-17T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Paris",
+      "en": "Paris",
+      "wikidata": "Q90"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q1268",
+    "gnd": "118520539",
+    "viaf": "71319254"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2584445182,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Frederic Chopin photo.jpeg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Frederic_Chopin_photo.jpeg",
+    "urheber": "Louis-Auguste Bisson",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

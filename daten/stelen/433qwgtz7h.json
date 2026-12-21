@@ -1,0 +1,62 @@
+{
+  "id": "433qwgtz7h",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Rabindranath Tagore",
+    "en": "Rabindranath Tagore"
+  },
+  "sortiert": {
+    "de": "Tagore, Rabindranath",
+    "en": "Tagore, Rabindranath"
+  },
+  "geburtsjahr_auswahl": 1861,
+  "zeile": {
+    "de": "Dichter und Philosoph",
+    "en": "Poet and philosopher"
+  },
+  "geboren": {
+    "zeit": "+1861-05-07T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Kolkata",
+      "en": "Kolkata",
+      "wikidata": "Q1348"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1941-08-07T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Kolkata",
+      "en": "Kolkata",
+      "wikidata": "Q1348"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q7241",
+    "gnd": "118620517",
+    "viaf": "24608356"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2580218901,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Rabindranath Tagore in 1909.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Rabindranath_Tagore_in_1909.jpg",
+    "urheber": "Generalstabens litografiska anstalt",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

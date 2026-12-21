@@ -1,0 +1,63 @@
+{
+  "id": "qe3wtqzhb1",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Ada Lovelace",
+    "en": "Ada Lovelace"
+  },
+  "sortiert": {
+    "de": "Lovelace, Ada",
+    "en": "Lovelace, Ada"
+  },
+  "geburtsjahr_auswahl": 1815,
+  "zeile": {
+    "de": "Mathematikerin",
+    "en": "Mathematician"
+  },
+  "geboren": {
+    "zeit": "+1815-12-10T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "London",
+      "en": "London",
+      "wikidata": "Q84"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1852-11-27T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "London",
+      "en": "London",
+      "wikidata": "Q123634",
+      "ortschaft": true
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q7259",
+    "gnd": "119232022",
+    "viaf": "61632881"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2577032993,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Ada Byron daguerreotype by Antoine Claudet 1843 or 1850 - cropped.png",
+    "seite": "https://commons.wikimedia.org/wiki/File:Ada_Byron_daguerreotype_by_Antoine_Claudet_1843_or_1850_-_cropped.png",
+    "urheber": "Antoine Claudet",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "zyrrkf7pgj",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Albert Einstein",
+    "en": "Albert Einstein"
+  },
+  "sortiert": {
+    "de": "Einstein, Albert",
+    "en": "Einstein, Albert"
+  },
+  "geburtsjahr_auswahl": 1879,
+  "zeile": {
+    "de": "Theoretischer Physiker",
+    "en": "Theoretical physicist"
+  },
+  "geboren": {
+    "zeit": "+1879-03-14T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Ulm",
+      "en": "Ulm",
+      "wikidata": "Q3012"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1955-04-18T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Princeton",
+      "en": "Princeton",
+      "wikidata": "Q138518"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q937",
+    "gnd": "118529579",
+    "viaf": "75121530"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2584613933,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Albert Einstein Head cleaned.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg",
+    "urheber": "Oren Jack Turner",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

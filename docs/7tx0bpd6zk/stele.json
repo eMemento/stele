@@ -1,0 +1,64 @@
+{
+  "adresse": "https://ememen.to/stele/7tx0bpd6zk/",
+  "id": "7tx0bpd6zk",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Mohandas Karamchand Gandhi",
+    "en": "Mahatma Gandhi"
+  },
+  "sortiert": {
+    "de": "Gandhi, Mahatma",
+    "en": "Gandhi, Mahatma"
+  },
+  "geburtsjahr_auswahl": 1869,
+  "zeile": {
+    "de": "Anführer der indischen Unabhängigkeitsbewegung",
+    "en": "Leader of the Indian independence movement"
+  },
+  "geboren": {
+    "zeit": "+1869-10-02T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Porbandar",
+      "en": "Porbandar",
+      "wikidata": "Q6419912"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1948-01-30T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Neu-Delhi",
+      "en": "New Delhi",
+      "wikidata": "Q1381516",
+      "ortschaft": true
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q1001",
+    "gnd": "118639145",
+    "viaf": "71391324"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2582984948,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Mahatma-Gandhi, studio, 1931.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi,_studio,_1931.jpg",
+    "urheber": "Elliott & Fry",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

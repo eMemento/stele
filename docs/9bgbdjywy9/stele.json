@@ -1,0 +1,65 @@
+{
+  "adresse": "https://ememen.to/stele/9bgbdjywy9/",
+  "id": "9bgbdjywy9",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Katsushika Hokusai",
+    "en": "Katsushika Hokusai"
+  },
+  "sortiert": {
+    "de": "Hokusai",
+    "en": "Hokusai"
+  },
+  "geburtsjahr_auswahl": 1760,
+  "zeile": {
+    "de": "Maler und Holzschnittkünstler",
+    "en": "Painter and printmaker"
+  },
+  "geboren": {
+    "zeit": "+1760-10-31T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Edo",
+      "en": "Edo",
+      "wikidata": "Q3140127",
+      "ortschaft": true
+    }
+  },
+  "gestorben": {
+    "zeit": "+1849-05-10T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Edo",
+      "en": "Edo",
+      "wikidata": "Q720644",
+      "ortschaft": true
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q5586",
+    "gnd": "118552929",
+    "viaf": "69033717"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2584211577,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Hokusai as an old man.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Hokusai_as_an_old_man.jpg",
+    "urheber": "missing name",
+    "lizenz": "CC0",
+    "lizenz_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "adresse": "https://ememen.to/stele/r5z6bmq06v/",
+  "id": "r5z6bmq06v",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Patrice Lumumba",
+    "en": "Patrice Lumumba"
+  },
+  "sortiert": {
+    "de": "Lumumba, Patrice",
+    "en": "Lumumba, Patrice"
+  },
+  "geburtsjahr_auswahl": 1925,
+  "zeile": {
+    "de": "Erster Ministerpräsident des unabhängigen Kongo",
+    "en": "First Prime Minister of independent Congo"
+  },
+  "geboren": {
+    "zeit": "+1925-07-02T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Katakokombe",
+      "en": "Katakokombe",
+      "wikidata": "Q3193903"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1961-01-17T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Lubumbashi",
+      "en": "Lubumbashi",
+      "wikidata": "Q187593"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q161672",
+    "gnd": "118575295",
+    "viaf": "66598261"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2582116606,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "PatriceLumumba1960.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:PatriceLumumba1960.jpg",
+    "urheber": "Harry Pot for Anefo",
+    "lizenz": "CC BY 4.0",
+    "lizenz_url": "https://creativecommons.org/licenses/by/4.0",
+    "gemeinfrei": false,
+    "abgerufen": "2026-12-21"
+  }
+}
