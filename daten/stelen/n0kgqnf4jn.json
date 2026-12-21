@@ -1,0 +1,62 @@
+{
+  "id": "n0kgqnf4jn",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Lu Xun",
+    "en": "Lu Xun"
+  },
+  "sortiert": {
+    "de": "Lu Xun",
+    "en": "Lu Xun"
+  },
+  "geburtsjahr_auswahl": 1881,
+  "zeile": {
+    "de": "Schriftsteller",
+    "en": "Writer"
+  },
+  "geboren": {
+    "zeit": "+1881-09-25T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Shaoxing",
+      "en": "Shaoxing",
+      "wikidata": "Q42666"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1936-10-19T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Shanghai",
+      "en": "Shanghai",
+      "wikidata": "Q8686"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q23114",
+    "gnd": "118574647",
+    "viaf": "29537230"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2585151877,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "LuXun1930.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:LuXun1930.jpg",
+    "urheber": "Unknown author Unknown author",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

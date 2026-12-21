@@ -1,0 +1,64 @@
+{
+  "id": "6ny3cpsebc",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Matsuo Bashō",
+    "en": "Matsuo Bashō"
+  },
+  "sortiert": {
+    "de": "Bashō, Matsuo",
+    "en": "Bashō, Matsuo"
+  },
+  "geburtsjahr_auswahl": 1644,
+  "zeile": {
+    "de": "Dichter des Haiku",
+    "en": "Haiku poet"
+  },
+  "geboren": {
+    "zeit": "+1644-01-01T00:00:00Z",
+    "genauigkeit": 9,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Iga",
+      "en": "Iga",
+      "wikidata": "Q11614939",
+      "ortschaft": true
+    }
+  },
+  "gestorben": {
+    "zeit": "+1694-11-28T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Osaka",
+      "en": "Osaka",
+      "wikidata": "Q6843510",
+      "ortschaft": true
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q5676",
+    "gnd": "118653369",
+    "viaf": "12304628"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2584712507,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Basho by Buson.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Basho_by_Buson.jpg",
+    "urheber": "unknown",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "pmgb57y7d3",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Johanna von Orléans",
+    "en": "Joan of Arc"
+  },
+  "sortiert": {
+    "de": "Johanna von Orléans",
+    "en": "Joan of Arc"
+  },
+  "geburtsjahr_auswahl": 1412,
+  "zeile": {
+    "de": "Heerführerin im Hundertjährigen Krieg",
+    "en": "Military leader in the Hundred Years’ War"
+  },
+  "geboren": {
+    "zeit": "+1412-00-00T00:00:00Z",
+    "genauigkeit": 9,
+    "kalender": "julianisch",
+    "um": true,
+    "ort": {
+      "de": "Domrémy-la-Pucelle",
+      "en": "Domrémy-la-Pucelle",
+      "wikidata": "Q209069"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1431-05-30T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "julianisch",
+    "um": false,
+    "ort": {
+      "de": "Rouen",
+      "en": "Rouen",
+      "wikidata": "Q30974"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q7226",
+    "gnd": "118557238",
+    "viaf": "97108273"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2583935447,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Albert Lynch - Jeanne d'Arc.png",
+    "seite": "https://commons.wikimedia.org/wiki/File:Albert_Lynch_-_Jeanne_d%27Arc.png",
+    "urheber": "Albert Lynch",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

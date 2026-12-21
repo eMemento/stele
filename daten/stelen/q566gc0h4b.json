@@ -1,0 +1,64 @@
+{
+  "id": "q566gc0h4b",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Charles Darwin",
+    "en": "Charles Darwin"
+  },
+  "sortiert": {
+    "de": "Darwin, Charles",
+    "en": "Darwin, Charles"
+  },
+  "geburtsjahr_auswahl": 1809,
+  "zeile": {
+    "de": "Naturforscher",
+    "en": "Naturalist"
+  },
+  "geboren": {
+    "zeit": "+1809-02-12T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Shrewsbury",
+      "en": "Shrewsbury",
+      "wikidata": "Q2412935",
+      "ortschaft": true
+    }
+  },
+  "gestorben": {
+    "zeit": "+1882-04-19T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Downe",
+      "en": "Downe",
+      "wikidata": "Q3038318",
+      "ortschaft": true
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q1035",
+    "gnd": "118523813",
+    "viaf": "27063124"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2583794044,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Charles Darwin portrait.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Charles_Darwin_portrait.jpg",
+    "urheber": "Herbert Rose Barraud",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

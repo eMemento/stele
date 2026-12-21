@@ -1,0 +1,62 @@
+{
+  "id": "b8axv8x786",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Artemisia Gentileschi",
+    "en": "Artemisia Gentileschi"
+  },
+  "sortiert": {
+    "de": "Gentileschi, Artemisia",
+    "en": "Gentileschi, Artemisia"
+  },
+  "geburtsjahr_auswahl": 1593,
+  "zeile": {
+    "de": "Malerin des Barock",
+    "en": "Baroque painter"
+  },
+  "geboren": {
+    "zeit": "+1593-07-08T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Rom",
+      "en": "Rome",
+      "wikidata": "Q220"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1653-01-01T00:00:00Z",
+    "genauigkeit": 9,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Neapel",
+      "en": "Naples",
+      "wikidata": "Q2634"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q212657",
+    "gnd": "118936794",
+    "viaf": "309780277"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2577088479,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Artemisia Gentileschi Selfportrait Martyr.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Artemisia_Gentileschi_Selfportrait_Martyr.jpg",
+    "urheber": "Artemisia Gentileschi",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

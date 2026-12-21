@@ -1,0 +1,62 @@
+{
+  "id": "5q6prtz58n",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Ludwig van Beethoven",
+    "en": "Ludwig van Beethoven"
+  },
+  "sortiert": {
+    "de": "Beethoven, Ludwig van",
+    "en": "Beethoven, Ludwig van"
+  },
+  "geburtsjahr_auswahl": 1770,
+  "zeile": {
+    "de": "Komponist",
+    "en": "Composer"
+  },
+  "geboren": {
+    "zeit": "+1770-12-16T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Bonn",
+      "en": "Bonn",
+      "wikidata": "Q586"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1827-03-26T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Wien",
+      "en": "Vienna",
+      "wikidata": "Q1741"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q255",
+    "gnd": "118508288",
+    "viaf": "32182557"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2585110806,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Beethoven.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Beethoven.jpg",
+    "urheber": "Joseph Karl Stieler",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

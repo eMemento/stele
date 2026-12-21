@@ -1,0 +1,63 @@
+{
+  "adresse": "https://ememen.to/stele/g0tz0sd6nx/",
+  "id": "g0tz0sd6nx",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Zheng He",
+    "en": "Zheng He"
+  },
+  "sortiert": {
+    "de": "Zheng He",
+    "en": "Zheng He"
+  },
+  "geburtsjahr_auswahl": 1371,
+  "zeile": {
+    "de": "Admiral und Seefahrer",
+    "en": "Admiral and navigator"
+  },
+  "geboren": {
+    "zeit": "+1371-00-00T00:00:00Z",
+    "genauigkeit": 9,
+    "kalender": "julianisch",
+    "um": false,
+    "ort": {
+      "de": "Kunming",
+      "en": "Kunming",
+      "wikidata": "Q182852"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1433-00-00T00:00:00Z",
+    "genauigkeit": 9,
+    "kalender": "julianisch",
+    "um": false,
+    "ort": {
+      "de": "Nanjing",
+      "en": "Nanjing",
+      "wikidata": "Q16666"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q7333",
+    "gnd": "119209365",
+    "viaf": "72199054"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2574059309,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "2016 Malakka, Stadhuys (09).jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:2016_Malakka,_Stadhuys_(09).jpg",
+    "urheber": "Marcin Konsek",
+    "lizenz": "CC BY-SA 4.0",
+    "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "gemeinfrei": false,
+    "abgerufen": "2026-12-21"
+  }
+}

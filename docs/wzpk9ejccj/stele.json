@@ -1,0 +1,63 @@
+{
+  "adresse": "https://ememen.to/stele/wzpk9ejccj/",
+  "id": "wzpk9ejccj",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Friedrich Schiller",
+    "en": "Friedrich Schiller"
+  },
+  "sortiert": {
+    "de": "Schiller, Friedrich",
+    "en": "Schiller, Friedrich"
+  },
+  "geburtsjahr_auswahl": 1759,
+  "zeile": {
+    "de": "Dichter und Dramatiker",
+    "en": "Poet and playwright"
+  },
+  "geboren": {
+    "zeit": "+1759-11-10T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Marbach am Neckar",
+      "en": "Marbach am Neckar",
+      "wikidata": "Q61890"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1805-05-09T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Weimar",
+      "en": "Weimar",
+      "wikidata": "Q3955"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q22670",
+    "gnd": "118607626",
+    "viaf": "96994450"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2583680493,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Friedrich Schiller by Ludovike Simanowiz.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Friedrich_Schiller_by_Ludovike_Simanowiz.jpg",
+    "urheber": "Ludovike Simanowiz",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "11b2mnv2k7",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Henry Dunant",
+    "en": "Henry Dunant"
+  },
+  "sortiert": {
+    "de": "Dunant, Henry",
+    "en": "Dunant, Henry"
+  },
+  "geburtsjahr_auswahl": 1828,
+  "zeile": {
+    "de": "Mitbegründer des Roten Kreuzes",
+    "en": "Co-founder of the Red Cross"
+  },
+  "geboren": {
+    "zeit": "+1828-05-08T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Genf",
+      "en": "Geneva",
+      "wikidata": "Q71"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1910-10-30T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Heiden",
+      "en": "Heiden",
+      "wikidata": "Q68315"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q12091",
+    "gnd": "118528114",
+    "viaf": "37053483"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2583500365,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Henry Dunant-young.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Henry_Dunant-young.jpg",
+    "urheber": "Frédéric Boissonnas",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

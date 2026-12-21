@@ -1,0 +1,63 @@
+{
+  "adresse": "https://ememen.to/stele/806ywx2m2y/",
+  "id": "806ywx2m2y",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Miguel de Cervantes",
+    "en": "Miguel de Cervantes"
+  },
+  "sortiert": {
+    "de": "Cervantes, Miguel de",
+    "en": "Cervantes, Miguel de"
+  },
+  "geburtsjahr_auswahl": 1547,
+  "zeile": {
+    "de": "Schriftsteller und Dramatiker",
+    "en": "Novelist and playwright"
+  },
+  "geboren": {
+    "zeit": "+1547-09-29T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "julianisch",
+    "um": true,
+    "ort": {
+      "de": "Alcalá de Henares",
+      "en": "Alcalá de Henares",
+      "wikidata": "Q46940"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1616-04-22T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Madrid",
+      "en": "Madrid",
+      "wikidata": "Q2807"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q5682",
+    "gnd": "11851993X",
+    "viaf": "17220427"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2585179771,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Cervantes Jáuregui.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Cervantes_J%C3%A1uregui.jpg",
+    "urheber": "Attributed to Juan de Jáuregui",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

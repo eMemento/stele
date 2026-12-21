@@ -1,0 +1,63 @@
+{
+  "adresse": "https://ememen.to/stele/3764hrktkk/",
+  "id": "3764hrktkk",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Olympe de Gouges",
+    "en": "Olympe de Gouges"
+  },
+  "sortiert": {
+    "de": "Gouges, Olympe de",
+    "en": "Gouges, Olympe de"
+  },
+  "geburtsjahr_auswahl": 1748,
+  "zeile": {
+    "de": "Schriftstellerin und Frauenrechtlerin",
+    "en": "Writer and campaigner for women’s rights"
+  },
+  "geboren": {
+    "zeit": "+1748-05-07T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Montauban",
+      "en": "Montauban",
+      "wikidata": "Q172593"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1793-11-03T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Paris",
+      "en": "Paris",
+      "wikidata": "Q90"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q206972",
+    "gnd": "11854103X",
+    "viaf": "9846924"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2574088451,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Marie-Olympe-de-Gouges.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Marie-Olympe-de-Gouges.jpg",
+    "urheber": "Alexander Kucharsky",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "86bbyg5qt6",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Louis Pasteur",
+    "en": "Louis Pasteur"
+  },
+  "sortiert": {
+    "de": "Pasteur, Louis",
+    "en": "Pasteur, Louis"
+  },
+  "geburtsjahr_auswahl": 1822,
+  "zeile": {
+    "de": "Chemiker und Mikrobiologe",
+    "en": "Chemist and microbiologist"
+  },
+  "geboren": {
+    "zeit": "+1822-12-27T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Dole",
+      "en": "Dole",
+      "wikidata": "Q205586"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1895-09-28T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Marnes-la-Coquette",
+      "en": "Marnes-la-Coquette",
+      "wikidata": "Q19060369",
+      "ortschaft": true
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q529",
+    "gnd": "118591959",
+    "viaf": "54152415"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2583183282,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Louis Pasteur (1822 - 1895), microbiologist and chemist Wellcome V0026980.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Louis_Pasteur_(1822_-_1895),_microbiologist_and_chemist_Wellcome_V0026980.jpg",
+    "urheber": "Paul Nadar",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

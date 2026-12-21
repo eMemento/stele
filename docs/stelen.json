@@ -1,0 +1,1507 @@
+{
+  "beschreibung": "Register der Stelen von eMemento. Jede Kennung ist dauerhaft und wird nie neu vergeben.",
+  "lizenz": "CC0-1.0",
+  "erzeugt": "2026-12-21",
+  "stelen": [
+    {
+      "id": "0j8d37s15y",
+      "adresse": "https://ememen.to/stele/0j8d37s15y/",
+      "status": "aktiv",
+      "name": {
+        "de": "Clara Schumann",
+        "en": "Clara Schumann"
+      },
+      "jahre": "1819 – 1896",
+      "kennungen": {
+        "wikidata": "Q132232",
+        "gnd": "11861164X",
+        "viaf": "44499359"
+      }
+    },
+    {
+      "id": "0tcg302e76",
+      "adresse": "https://ememen.to/stele/0tcg302e76/",
+      "status": "aktiv",
+      "name": {
+        "de": "Claude Monet",
+        "en": "Claude Monet"
+      },
+      "jahre": "1840 – 1926",
+      "kennungen": {
+        "wikidata": "Q296",
+        "gnd": "11858345X",
+        "viaf": "24605513"
+      }
+    },
+    {
+      "id": "11b2mnv2k7",
+      "adresse": "https://ememen.to/stele/11b2mnv2k7/",
+      "status": "aktiv",
+      "name": {
+        "de": "Henry Dunant",
+        "en": "Henry Dunant"
+      },
+      "jahre": "1828 – 1910",
+      "kennungen": {
+        "wikidata": "Q12091",
+        "gnd": "118528114",
+        "viaf": "37053483"
+      }
+    },
+    {
+      "id": "13hwj3vh46",
+      "adresse": "https://ememen.to/stele/13hwj3vh46/",
+      "status": "aktiv",
+      "name": {
+        "de": "Sejong der Große",
+        "en": "Sejong the Great"
+      },
+      "jahre": "1397 – 1450",
+      "kennungen": {
+        "wikidata": "Q37682",
+        "gnd": "12119423X",
+        "viaf": "87107157"
+      }
+    },
+    {
+      "id": "1afpb6g9sq",
+      "adresse": "https://ememen.to/stele/1afpb6g9sq/",
+      "status": "aktiv",
+      "name": {
+        "de": "Frederick Douglass",
+        "en": "Frederick Douglass"
+      },
+      "jahre": "1818 – 1895",
+      "kennungen": {
+        "wikidata": "Q215562",
+        "gnd": "118527096",
+        "viaf": "10088"
+      }
+    },
+    {
+      "id": "1qr956dxm3",
+      "adresse": "https://ememen.to/stele/1qr956dxm3/",
+      "status": "aktiv",
+      "name": {
+        "de": "Wolfgang Amadeus Mozart",
+        "en": "Wolfgang Amadeus Mozart"
+      },
+      "jahre": "1756 – 1791",
+      "kennungen": {
+        "wikidata": "Q254",
+        "gnd": "118584596",
+        "viaf": "32197206"
+      }
+    },
+    {
+      "id": "2cqa09br37",
+      "adresse": "https://ememen.to/stele/2cqa09br37/",
+      "status": "aktiv",
+      "name": {
+        "de": "Frédéric Chopin",
+        "en": "Frédéric Chopin"
+      },
+      "jahre": "1810 – 1849",
+      "kennungen": {
+        "wikidata": "Q1268",
+        "gnd": "118520539",
+        "viaf": "71319254"
+      }
+    },
+    {
+      "id": "2mhkrnm1bj",
+      "adresse": "https://ememen.to/stele/2mhkrnm1bj/",
+      "status": "aktiv",
+      "name": {
+        "de": "Isaac Newton",
+        "en": "Isaac Newton"
+      },
+      "jahre": "1642 – 1727",
+      "kennungen": {
+        "wikidata": "Q935",
+        "gnd": "118587544",
+        "viaf": "22146457"
+      }
+    },
+    {
+      "id": "2p8k97k1py",
+      "adresse": "https://ememen.to/stele/2p8k97k1py/",
+      "status": "aktiv",
+      "name": {
+        "de": "Jane Austen",
+        "en": "Jane Austen"
+      },
+      "jahre": "1775 – 1817",
+      "kennungen": {
+        "wikidata": "Q36322",
+        "gnd": "118505173",
+        "viaf": "102333412"
+      }
+    },
+    {
+      "id": "2y8p4dnvjb",
+      "adresse": "https://ememen.to/stele/2y8p4dnvjb/",
+      "status": "aktiv",
+      "name": {
+        "de": "Jean-Jacques Rousseau",
+        "en": "Jean-Jacques Rousseau"
+      },
+      "jahre": "1712 – 1778",
+      "kennungen": {
+        "wikidata": "Q6527",
+        "gnd": "118603426",
+        "viaf": "100184045"
+      }
+    },
+    {
+      "id": "2yaqk3jb2f",
+      "adresse": "https://ememen.to/stele/2yaqk3jb2f/",
+      "status": "aktiv",
+      "name": {
+        "de": "Christine de Pizan",
+        "en": "Christine de Pizan"
+      },
+      "jahre": "1364 – 1430",
+      "kennungen": {
+        "wikidata": "Q234816",
+        "gnd": "118520644",
+        "viaf": "100188547"
+      }
+    },
+    {
+      "id": "35qr22w2aw",
+      "adresse": "https://ememen.to/stele/35qr22w2aw/",
+      "status": "aktiv",
+      "name": {
+        "de": "Maria Sibylla Merian",
+        "en": "Maria Sibylla Merian"
+      },
+      "jahre": "1647 – 1717",
+      "kennungen": {
+        "wikidata": "Q62530",
+        "gnd": "118581082",
+        "viaf": "106967757"
+      }
+    },
+    {
+      "id": "3764hrktkk",
+      "adresse": "https://ememen.to/stele/3764hrktkk/",
+      "status": "aktiv",
+      "name": {
+        "de": "Olympe de Gouges",
+        "en": "Olympe de Gouges"
+      },
+      "jahre": "1748 – 1793",
+      "kennungen": {
+        "wikidata": "Q206972",
+        "gnd": "11854103X",
+        "viaf": "9846924"
+      }
+    },
+    {
+      "id": "3ekbkqkywf",
+      "adresse": "https://ememen.to/stele/3ekbkqkywf/",
+      "status": "aktiv",
+      "name": {
+        "de": "Johannes Gutenberg",
+        "en": "Johannes Gutenberg"
+      },
+      "jahre": "um 1400 – 1468",
+      "kennungen": {
+        "wikidata": "Q8958",
+        "gnd": "118543768",
+        "viaf": "9815820"
+      }
+    },
+    {
+      "id": "3gyyjnfe7z",
+      "adresse": "https://ememen.to/stele/3gyyjnfe7z/",
+      "status": "aktiv",
+      "name": {
+        "de": "Nikola Tesla",
+        "en": "Nikola Tesla"
+      },
+      "jahre": "1856 – 1943",
+      "kennungen": {
+        "wikidata": "Q9036",
+        "gnd": "119219166",
+        "viaf": "70194046"
+      }
+    },
+    {
+      "id": "433qwgtz7h",
+      "adresse": "https://ememen.to/stele/433qwgtz7h/",
+      "status": "aktiv",
+      "name": {
+        "de": "Rabindranath Tagore",
+        "en": "Rabindranath Tagore"
+      },
+      "jahre": "1861 – 1941",
+      "kennungen": {
+        "wikidata": "Q7241",
+        "gnd": "118620517",
+        "viaf": "24608356"
+      }
+    },
+    {
+      "id": "4ac9xcpnbd",
+      "adresse": "https://ememen.to/stele/4ac9xcpnbd/",
+      "status": "aktiv",
+      "name": {
+        "de": "Alexander von Humboldt",
+        "en": "Alexander von Humboldt"
+      },
+      "jahre": "1769 – 1859",
+      "kennungen": {
+        "wikidata": "Q6694",
+        "gnd": "118554700",
+        "viaf": "95193235"
+      }
+    },
+    {
+      "id": "4c87019gvh",
+      "adresse": "https://ememen.to/stele/4c87019gvh/",
+      "status": "aktiv",
+      "name": {
+        "de": "Leonardo da Vinci",
+        "en": "Leonardo da Vinci"
+      },
+      "jahre": "1452 – 1519",
+      "kennungen": {
+        "wikidata": "Q762",
+        "gnd": "118640445",
+        "viaf": "24604287"
+      }
+    },
+    {
+      "id": "4nxxmh1mmp",
+      "adresse": "https://ememen.to/stele/4nxxmh1mmp/",
+      "status": "aktiv",
+      "name": {
+        "de": "Martin Luther",
+        "en": "Martin Luther"
+      },
+      "jahre": "1483 – 1546",
+      "kennungen": {
+        "wikidata": "Q9554",
+        "gnd": "118575449",
+        "viaf": "14773105"
+      }
+    },
+    {
+      "id": "4zxzhqjep9",
+      "adresse": "https://ememen.to/stele/4zxzhqjep9/",
+      "status": "aktiv",
+      "name": {
+        "de": "Martin Luther King",
+        "en": "Martin Luther King Jr."
+      },
+      "jahre": "1929 – 1968",
+      "kennungen": {
+        "wikidata": "Q8027",
+        "gnd": "118562215",
+        "viaf": "100170140"
+      }
+    },
+    {
+      "id": "5q6prtz58n",
+      "adresse": "https://ememen.to/stele/5q6prtz58n/",
+      "status": "aktiv",
+      "name": {
+        "de": "Ludwig van Beethoven",
+        "en": "Ludwig van Beethoven"
+      },
+      "jahre": "1770 – 1827",
+      "kennungen": {
+        "wikidata": "Q255",
+        "gnd": "118508288",
+        "viaf": "32182557"
+      }
+    },
+    {
+      "id": "6a2v7bdyt7",
+      "adresse": "https://ememen.to/stele/6a2v7bdyt7/",
+      "status": "aktiv",
+      "name": {
+        "de": "Geoffrey Chaucer",
+        "en": "Geoffrey Chaucer"
+      },
+      "jahre": "um 1343 – 1400",
+      "kennungen": {
+        "wikidata": "Q5683",
+        "gnd": "118520245",
+        "viaf": "100185203"
+      }
+    },
+    {
+      "id": "6byvtn089g",
+      "adresse": "https://ememen.to/stele/6byvtn089g/",
+      "status": "aktiv",
+      "name": {
+        "de": "Franz Kafka",
+        "en": "Franz Kafka"
+      },
+      "jahre": "1883 – 1924",
+      "kennungen": {
+        "wikidata": "Q905",
+        "gnd": "118559230",
+        "viaf": "56611857"
+      }
+    },
+    {
+      "id": "6mz8d842jw",
+      "adresse": "https://ememen.to/stele/6mz8d842jw/",
+      "status": "aktiv",
+      "name": {
+        "de": "Lew Nikolajewitsch Tolstoi",
+        "en": "Leo Tolstoy"
+      },
+      "jahre": "1828 – 1910",
+      "kennungen": {
+        "wikidata": "Q7243",
+        "gnd": "11864291X",
+        "viaf": "96987389"
+      }
+    },
+    {
+      "id": "6ny3cpsebc",
+      "adresse": "https://ememen.to/stele/6ny3cpsebc/",
+      "status": "aktiv",
+      "name": {
+        "de": "Matsuo Bashō",
+        "en": "Matsuo Bashō"
+      },
+      "jahre": "1644 – 1694",
+      "kennungen": {
+        "wikidata": "Q5676",
+        "gnd": "118653369",
+        "viaf": "12304628"
+      }
+    },
+    {
+      "id": "6z2s928ch1",
+      "adresse": "https://ememen.to/stele/6z2s928ch1/",
+      "status": "aktiv",
+      "name": {
+        "de": "Immanuel Kant",
+        "en": "Immanuel Kant"
+      },
+      "jahre": "1724 – 1804",
+      "kennungen": {
+        "wikidata": "Q9312",
+        "gnd": "118559796",
+        "viaf": "82088490"
+      }
+    },
+    {
+      "id": "7c3bebfacp",
+      "adresse": "https://ememen.to/stele/7c3bebfacp/",
+      "status": "aktiv",
+      "name": {
+        "de": "Benjamin Franklin",
+        "en": "Benjamin Franklin"
+      },
+      "jahre": "1706 – 1790",
+      "kennungen": {
+        "wikidata": "Q34969",
+        "gnd": "118534912",
+        "viaf": "56609913"
+      }
+    },
+    {
+      "id": "7cf3ee79jg",
+      "adresse": "https://ememen.to/stele/7cf3ee79jg/",
+      "status": "aktiv",
+      "name": {
+        "de": "Kate Sheppard",
+        "en": "Kate Sheppard"
+      },
+      "jahre": "1847 – 1934",
+      "kennungen": {
+        "wikidata": "Q455072",
+        "gnd": "1028855079",
+        "viaf": "21351976"
+      }
+    },
+    {
+      "id": "7hm5gy8j1z",
+      "adresse": "https://ememen.to/stele/7hm5gy8j1z/",
+      "status": "aktiv",
+      "name": {
+        "de": "Alan Turing",
+        "en": "Alan Turing"
+      },
+      "jahre": "1912 – 1954",
+      "kennungen": {
+        "wikidata": "Q7251",
+        "gnd": "118802976",
+        "viaf": "41887917"
+      }
+    },
+    {
+      "id": "7tx0bpd6zk",
+      "adresse": "https://ememen.to/stele/7tx0bpd6zk/",
+      "status": "aktiv",
+      "name": {
+        "de": "Mohandas Karamchand Gandhi",
+        "en": "Mahatma Gandhi"
+      },
+      "jahre": "1869 – 1948",
+      "kennungen": {
+        "wikidata": "Q1001",
+        "gnd": "118639145",
+        "viaf": "71391324"
+      }
+    },
+    {
+      "id": "806ywx2m2y",
+      "adresse": "https://ememen.to/stele/806ywx2m2y/",
+      "status": "aktiv",
+      "name": {
+        "de": "Miguel de Cervantes",
+        "en": "Miguel de Cervantes"
+      },
+      "jahre": "um 1547 – 1616",
+      "kennungen": {
+        "wikidata": "Q5682",
+        "gnd": "11851993X",
+        "viaf": "17220427"
+      }
+    },
+    {
+      "id": "86bbyg5qt6",
+      "adresse": "https://ememen.to/stele/86bbyg5qt6/",
+      "status": "aktiv",
+      "name": {
+        "de": "Louis Pasteur",
+        "en": "Louis Pasteur"
+      },
+      "jahre": "1822 – 1895",
+      "kennungen": {
+        "wikidata": "Q529",
+        "gnd": "118591959",
+        "viaf": "54152415"
+      }
+    },
+    {
+      "id": "88wvvmnrrb",
+      "adresse": "https://ememen.to/stele/88wvvmnrrb/",
+      "status": "aktiv",
+      "name": {
+        "de": "Thomas von Aquin",
+        "en": "Thomas Aquinas"
+      },
+      "jahre": "1225 – 1274",
+      "kennungen": {
+        "wikidata": "Q9438",
+        "gnd": "118622110",
+        "viaf": "100910150"
+      }
+    },
+    {
+      "id": "8kkskvxnjr",
+      "adresse": "https://ememen.to/stele/8kkskvxnjr/",
+      "status": "aktiv",
+      "name": {
+        "de": "Victor Hugo",
+        "en": "Victor Hugo"
+      },
+      "jahre": "1802 – 1885",
+      "kennungen": {
+        "wikidata": "Q535",
+        "gnd": "118554654",
+        "viaf": "9847974"
+      }
+    },
+    {
+      "id": "9bgbdjywy9",
+      "adresse": "https://ememen.to/stele/9bgbdjywy9/",
+      "status": "aktiv",
+      "name": {
+        "de": "Katsushika Hokusai",
+        "en": "Katsushika Hokusai"
+      },
+      "jahre": "1760 – 1849",
+      "kennungen": {
+        "wikidata": "Q5586",
+        "gnd": "118552929",
+        "viaf": "69033717"
+      }
+    },
+    {
+      "id": "9g9fefdmkg",
+      "adresse": "https://ememen.to/stele/9g9fefdmkg/",
+      "status": "aktiv",
+      "name": {
+        "de": "Mirza Ghalib",
+        "en": "Mirza Ghalib"
+      },
+      "jahre": "1797 – 1869",
+      "kennungen": {
+        "wikidata": "Q107000",
+        "gnd": "118717189",
+        "viaf": "7429542"
+      }
+    },
+    {
+      "id": "9s9stvctkz",
+      "adresse": "https://ememen.to/stele/9s9stvctkz/",
+      "status": "aktiv",
+      "name": {
+        "de": "Francesco Petrarca",
+        "en": "Petrarch"
+      },
+      "jahre": "1304 – 1374",
+      "kennungen": {
+        "wikidata": "Q1401",
+        "gnd": "118593234",
+        "viaf": "39382430"
+      }
+    },
+    {
+      "id": "9xp4rwyvxa",
+      "adresse": "https://ememen.to/stele/9xp4rwyvxa/",
+      "status": "aktiv",
+      "name": {
+        "de": "Nikolaus Kopernikus",
+        "en": "Nicolaus Copernicus"
+      },
+      "jahre": "1473 – 1543",
+      "kennungen": {
+        "wikidata": "Q619",
+        "gnd": "118565273",
+        "viaf": "71389288"
+      }
+    },
+    {
+      "id": "aew3gr8zdy",
+      "adresse": "https://ememen.to/stele/aew3gr8zdy/",
+      "status": "aktiv",
+      "name": {
+        "de": "Averroës",
+        "en": "Averroes"
+      },
+      "jahre": "1126 – 1198",
+      "kennungen": {
+        "wikidata": "Q39837",
+        "gnd": "118505238",
+        "viaf": "19688718"
+      }
+    },
+    {
+      "id": "aqs3ng74px",
+      "adresse": "https://ememen.to/stele/aqs3ng74px/",
+      "status": "aktiv",
+      "name": {
+        "de": "Ibn Battuta",
+        "en": "Ibn Battuta"
+      },
+      "jahre": "1304 – um 1368",
+      "kennungen": {
+        "wikidata": "Q7331",
+        "gnd": "118639765",
+        "viaf": "90635782"
+      }
+    },
+    {
+      "id": "b8axv8x786",
+      "adresse": "https://ememen.to/stele/b8axv8x786/",
+      "status": "aktiv",
+      "name": {
+        "de": "Artemisia Gentileschi",
+        "en": "Artemisia Gentileschi"
+      },
+      "jahre": "1593 – 1653",
+      "kennungen": {
+        "wikidata": "Q212657",
+        "gnd": "118936794",
+        "viaf": "309780277"
+      }
+    },
+    {
+      "id": "b8vfd2kmzr",
+      "adresse": "https://ememen.to/stele/b8vfd2kmzr/",
+      "status": "aktiv",
+      "name": {
+        "de": "Baruch de Spinoza",
+        "en": "Baruch Spinoza"
+      },
+      "jahre": "1632 – 1677",
+      "kennungen": {
+        "wikidata": "Q35802",
+        "gnd": "118616242",
+        "viaf": "22149024"
+      }
+    },
+    {
+      "id": "bfvdj592es",
+      "adresse": "https://ememen.to/stele/bfvdj592es/",
+      "status": "aktiv",
+      "name": {
+        "de": "Hannah Arendt",
+        "en": "Hannah Arendt"
+      },
+      "jahre": "1906 – 1975",
+      "kennungen": {
+        "wikidata": "Q60025",
+        "gnd": "11850391X",
+        "viaf": "105151053"
+      }
+    },
+    {
+      "id": "bjaajxwvm9",
+      "adresse": "https://ememen.to/stele/bjaajxwvm9/",
+      "status": "aktiv",
+      "name": {
+        "de": "Giotto di Bondone",
+        "en": "Giotto"
+      },
+      "jahre": "1267 – 1337",
+      "kennungen": {
+        "wikidata": "Q7814",
+        "gnd": "118539477",
+        "viaf": "27073355"
+      }
+    },
+    {
+      "id": "btmjhft305",
+      "adresse": "https://ememen.to/stele/btmjhft305/",
+      "status": "aktiv",
+      "name": {
+        "de": "Franz von Assisi",
+        "en": "Francis of Assisi"
+      },
+      "jahre": "1182 – 1226",
+      "kennungen": {
+        "wikidata": "Q676555",
+        "gnd": "118534963",
+        "viaf": "87832561"
+      }
+    },
+    {
+      "id": "c5d8skpn50",
+      "adresse": "https://ememen.to/stele/c5d8skpn50/",
+      "status": "aktiv",
+      "name": {
+        "de": "Virginia Woolf",
+        "en": "Virginia Woolf"
+      },
+      "jahre": "1882 – 1941",
+      "kennungen": {
+        "wikidata": "Q40909",
+        "gnd": "118635174",
+        "viaf": "39385478"
+      }
+    },
+    {
+      "id": "cdqe2ng3g4",
+      "adresse": "https://ememen.to/stele/cdqe2ng3g4/",
+      "status": "aktiv",
+      "name": {
+        "de": "Lise Meitner",
+        "en": "Lise Meitner"
+      },
+      "jahre": "1878 – 1968",
+      "kennungen": {
+        "wikidata": "Q56189",
+        "gnd": "118580477",
+        "viaf": "64160163"
+      }
+    },
+    {
+      "id": "chrpqq96mm",
+      "adresse": "https://ememen.to/stele/chrpqq96mm/",
+      "status": "aktiv",
+      "name": {
+        "de": "Albrecht Dürer",
+        "en": "Albrecht Dürer"
+      },
+      "jahre": "1471 – 1528",
+      "kennungen": {
+        "wikidata": "Q5580",
+        "gnd": "11852786X",
+        "viaf": "54146999"
+      }
+    },
+    {
+      "id": "cmaw82jkzw",
+      "adresse": "https://ememen.to/stele/cmaw82jkzw/",
+      "status": "aktiv",
+      "name": {
+        "de": "Dmitri Iwanowitsch Mendelejew",
+        "en": "Dmitri Mendeleev"
+      },
+      "jahre": "1834 – 1907",
+      "kennungen": {
+        "wikidata": "Q9106",
+        "gnd": "118641069",
+        "viaf": "71528062"
+      }
+    },
+    {
+      "id": "d25m3jtwnr",
+      "adresse": "https://ememen.to/stele/d25m3jtwnr/",
+      "status": "aktiv",
+      "name": {
+        "de": "Emily Dickinson",
+        "en": "Emily Dickinson"
+      },
+      "jahre": "1830 – 1886",
+      "kennungen": {
+        "wikidata": "Q4441",
+        "gnd": "118525255",
+        "viaf": "31995584"
+      }
+    },
+    {
+      "id": "dwszgv8pqp",
+      "adresse": "https://ememen.to/stele/dwszgv8pqp/",
+      "status": "aktiv",
+      "name": {
+        "de": "Charles Dickens",
+        "en": "Charles Dickens"
+      },
+      "jahre": "1812 – 1870",
+      "kennungen": {
+        "wikidata": "Q5686",
+        "gnd": "118525239",
+        "viaf": "88666393"
+      }
+    },
+    {
+      "id": "dya9h6bgnb",
+      "adresse": "https://ememen.to/stele/dya9h6bgnb/",
+      "status": "aktiv",
+      "name": {
+        "de": "Johann Wolfgang von Goethe",
+        "en": "Johann Wolfgang von Goethe"
+      },
+      "jahre": "1749 – 1832",
+      "kennungen": {
+        "wikidata": "Q5879",
+        "gnd": "118540238",
+        "viaf": "24602065"
+      }
+    },
+    {
+      "id": "erngg5g339",
+      "adresse": "https://ememen.to/stele/erngg5g339/",
+      "status": "aktiv",
+      "name": {
+        "de": "Michelangelo",
+        "en": "Michelangelo"
+      },
+      "jahre": "1475 – 1564",
+      "kennungen": {
+        "wikidata": "Q5592",
+        "gnd": "118582143",
+        "viaf": "24585191"
+      }
+    },
+    {
+      "id": "exjsac1kxa",
+      "adresse": "https://ememen.to/stele/exjsac1kxa/",
+      "status": "aktiv",
+      "name": {
+        "de": "Omar Khayyām",
+        "en": "Omar Khayyám"
+      },
+      "jahre": "1048 – 1131",
+      "kennungen": {
+        "wikidata": "Q35900",
+        "gnd": "118736302",
+        "viaf": "100210377"
+      }
+    },
+    {
+      "id": "fezpvb2mt2",
+      "adresse": "https://ememen.to/stele/fezpvb2mt2/",
+      "status": "aktiv",
+      "name": {
+        "de": "Voltaire",
+        "en": "Voltaire"
+      },
+      "jahre": "1694 – 1778",
+      "kennungen": {
+        "wikidata": "Q9068",
+        "gnd": "118627813",
+        "viaf": "36925746"
+      }
+    },
+    {
+      "id": "fjtbvwz5xy",
+      "adresse": "https://ememen.to/stele/fjtbvwz5xy/",
+      "status": "aktiv",
+      "name": {
+        "de": "Gottfried Wilhelm Leibniz",
+        "en": "Gottfried Wilhelm Leibniz"
+      },
+      "jahre": "1646 – 1716",
+      "kennungen": {
+        "wikidata": "Q9047",
+        "gnd": "118571249",
+        "viaf": "9849392"
+      }
+    },
+    {
+      "id": "fved3hqtxj",
+      "adresse": "https://ememen.to/stele/fved3hqtxj/",
+      "status": "aktiv",
+      "name": {
+        "de": "Li Qingzhao",
+        "en": "Li Qingzhao"
+      },
+      "jahre": "1084 – 1155",
+      "kennungen": {
+        "wikidata": "Q464470",
+        "gnd": "118978195",
+        "viaf": "73832575"
+      }
+    },
+    {
+      "id": "g0tz0sd6nx",
+      "adresse": "https://ememen.to/stele/g0tz0sd6nx/",
+      "status": "aktiv",
+      "name": {
+        "de": "Zheng He",
+        "en": "Zheng He"
+      },
+      "jahre": "1371 – 1433",
+      "kennungen": {
+        "wikidata": "Q7333",
+        "gnd": "119209365",
+        "viaf": "72199054"
+      }
+    },
+    {
+      "id": "g4e278az5m",
+      "adresse": "https://ememen.to/stele/g4e278az5m/",
+      "status": "aktiv",
+      "name": {
+        "de": "Charlie Chaplin",
+        "en": "Charlie Chaplin"
+      },
+      "jahre": "1889 – 1977",
+      "kennungen": {
+        "wikidata": "Q882",
+        "gnd": "118520113",
+        "viaf": "14767533"
+      }
+    },
+    {
+      "id": "gbmmc89218",
+      "adresse": "https://ememen.to/stele/gbmmc89218/",
+      "status": "aktiv",
+      "name": {
+        "de": "Johannes Kepler",
+        "en": "Johannes Kepler"
+      },
+      "jahre": "1571 – 1630",
+      "kennungen": {
+        "wikidata": "Q8963",
+        "gnd": "118561448",
+        "viaf": "41842150"
+      }
+    },
+    {
+      "id": "gpaxr7nqkz",
+      "adresse": "https://ememen.to/stele/gpaxr7nqkz/",
+      "status": "aktiv",
+      "name": {
+        "de": "Pablo Picasso",
+        "en": "Pablo Picasso"
+      },
+      "jahre": "1881 – 1973",
+      "kennungen": {
+        "wikidata": "Q5593",
+        "gnd": "118594206",
+        "viaf": "15873"
+      }
+    },
+    {
+      "id": "gzgf5zj46m",
+      "adresse": "https://ememen.to/stele/gzgf5zj46m/",
+      "status": "aktiv",
+      "name": {
+        "de": "Mansa Musa",
+        "en": "Mansa Musa"
+      },
+      "jahre": "um 1280 – 1337",
+      "kennungen": {
+        "wikidata": "Q309333",
+        "gnd": "1202811159",
+        "viaf": "1733517"
+      }
+    },
+    {
+      "id": "hgvepxqt0g",
+      "adresse": "https://ememen.to/stele/hgvepxqt0g/",
+      "status": "aktiv",
+      "name": {
+        "de": "Abraham Lincoln",
+        "en": "Abraham Lincoln"
+      },
+      "jahre": "1809 – 1865",
+      "kennungen": {
+        "wikidata": "Q91",
+        "gnd": "11857308X",
+        "viaf": "76349832"
+      }
+    },
+    {
+      "id": "hhg91vr245",
+      "adresse": "https://ememen.to/stele/hhg91vr245/",
+      "status": "aktiv",
+      "name": {
+        "de": "Carl von Linné",
+        "en": "Carl Linnaeus"
+      },
+      "jahre": "1707 – 1778",
+      "kennungen": {
+        "wikidata": "Q1043",
+        "gnd": "118573349",
+        "viaf": "34594730"
+      }
+    },
+    {
+      "id": "hxckfqp7ww",
+      "adresse": "https://ememen.to/stele/hxckfqp7ww/",
+      "status": "aktiv",
+      "name": {
+        "de": "Maimonides",
+        "en": "Maimonides"
+      },
+      "jahre": "1138 – 1204",
+      "kennungen": {
+        "wikidata": "Q127398",
+        "gnd": "118576488",
+        "viaf": "100185495"
+      }
+    },
+    {
+      "id": "m152s3f18x",
+      "adresse": "https://ememen.to/stele/m152s3f18x/",
+      "status": "aktiv",
+      "name": {
+        "de": "Frida Kahlo",
+        "en": "Frida Kahlo"
+      },
+      "jahre": "1907 – 1954",
+      "kennungen": {
+        "wikidata": "Q5588",
+        "gnd": "11855932X",
+        "viaf": "110981647"
+      }
+    },
+    {
+      "id": "n0kgqnf4jn",
+      "adresse": "https://ememen.to/stele/n0kgqnf4jn/",
+      "status": "aktiv",
+      "name": {
+        "de": "Lu Xun",
+        "en": "Lu Xun"
+      },
+      "jahre": "1881 – 1936",
+      "kennungen": {
+        "wikidata": "Q23114",
+        "gnd": "118574647",
+        "viaf": "29537230"
+      }
+    },
+    {
+      "id": "n7q5qmw91n",
+      "adresse": "https://ememen.to/stele/n7q5qmw91n/",
+      "status": "aktiv",
+      "name": {
+        "de": "Rembrandt van Rijn",
+        "en": "Rembrandt"
+      },
+      "jahre": "1606 – 1669",
+      "kennungen": {
+        "wikidata": "Q5598",
+        "gnd": "11859964X",
+        "viaf": "64013650"
+      }
+    },
+    {
+      "id": "nmghwrnm7n",
+      "adresse": "https://ememen.to/stele/nmghwrnm7n/",
+      "status": "aktiv",
+      "name": {
+        "de": "Marco Polo",
+        "en": "Marco Polo"
+      },
+      "jahre": "1254 – 1324",
+      "kennungen": {
+        "wikidata": "Q6101",
+        "gnd": "118595563",
+        "viaf": "173430120"
+      }
+    },
+    {
+      "id": "nqxb2nbtcx",
+      "adresse": "https://ememen.to/stele/nqxb2nbtcx/",
+      "status": "aktiv",
+      "name": {
+        "de": "Dschalal ad-Din ar-Rumi",
+        "en": "Rumi"
+      },
+      "jahre": "1207 – 1273",
+      "kennungen": {
+        "wikidata": "Q43347",
+        "gnd": "118716158",
+        "viaf": "98930150"
+      }
+    },
+    {
+      "id": "pmgb57y7d3",
+      "adresse": "https://ememen.to/stele/pmgb57y7d3/",
+      "status": "aktiv",
+      "name": {
+        "de": "Johanna von Orléans",
+        "en": "Joan of Arc"
+      },
+      "jahre": "um 1412 – 1431",
+      "kennungen": {
+        "wikidata": "Q7226",
+        "gnd": "118557238",
+        "viaf": "97108273"
+      }
+    },
+    {
+      "id": "pvf3m7bjpe",
+      "adresse": "https://ememen.to/stele/pvf3m7bjpe/",
+      "status": "aktiv",
+      "name": {
+        "de": "Hafis",
+        "en": "Hafez"
+      },
+      "jahre": "um 1325 – 1389",
+      "kennungen": {
+        "wikidata": "Q6240",
+        "gnd": "118544632",
+        "viaf": "56731778"
+      }
+    },
+    {
+      "id": "q43tfv93hq",
+      "adresse": "https://ememen.to/stele/q43tfv93hq/",
+      "status": "aktiv",
+      "name": {
+        "de": "Pjotr Iljitsch Tschaikowski",
+        "en": "Pyotr Ilyich Tchaikovsky"
+      },
+      "jahre": "1840 – 1893",
+      "kennungen": {
+        "wikidata": "Q7315",
+        "gnd": "118638157",
+        "viaf": "99258155"
+      }
+    },
+    {
+      "id": "q566gc0h4b",
+      "adresse": "https://ememen.to/stele/q566gc0h4b/",
+      "status": "aktiv",
+      "name": {
+        "de": "Charles Darwin",
+        "en": "Charles Darwin"
+      },
+      "jahre": "1809 – 1882",
+      "kennungen": {
+        "wikidata": "Q1035",
+        "gnd": "118523813",
+        "viaf": "27063124"
+      }
+    },
+    {
+      "id": "q82gafd9za",
+      "adresse": "https://ememen.to/stele/q82gafd9za/",
+      "status": "aktiv",
+      "name": {
+        "de": "Johann Sebastian Bach",
+        "en": "Johann Sebastian Bach"
+      },
+      "jahre": "1685 – 1750",
+      "kennungen": {
+        "wikidata": "Q1339",
+        "gnd": "11850553X",
+        "viaf": "12304462"
+      }
+    },
+    {
+      "id": "qe3wtqzhb1",
+      "adresse": "https://ememen.to/stele/qe3wtqzhb1/",
+      "status": "aktiv",
+      "name": {
+        "de": "Ada Lovelace",
+        "en": "Ada Lovelace"
+      },
+      "jahre": "1815 – 1852",
+      "kennungen": {
+        "wikidata": "Q7259",
+        "gnd": "119232022",
+        "viaf": "61632881"
+      }
+    },
+    {
+      "id": "qr06s7b6r2",
+      "adresse": "https://ememen.to/stele/qr06s7b6r2/",
+      "status": "aktiv",
+      "name": {
+        "de": "Dante Alighieri",
+        "en": "Dante Alighieri"
+      },
+      "jahre": "1265 – 1321",
+      "kennungen": {
+        "wikidata": "Q1067",
+        "gnd": "118523708",
+        "viaf": "97105654"
+      }
+    },
+    {
+      "id": "r5z6bmq06v",
+      "adresse": "https://ememen.to/stele/r5z6bmq06v/",
+      "status": "aktiv",
+      "name": {
+        "de": "Patrice Lumumba",
+        "en": "Patrice Lumumba"
+      },
+      "jahre": "1925 – 1961",
+      "kennungen": {
+        "wikidata": "Q161672",
+        "gnd": "118575295",
+        "viaf": "66598261"
+      }
+    },
+    {
+      "id": "rjf39a4byr",
+      "adresse": "https://ememen.to/stele/rjf39a4byr/",
+      "status": "aktiv",
+      "name": {
+        "de": "Sigmund Freud",
+        "en": "Sigmund Freud"
+      },
+      "jahre": "1856 – 1939",
+      "kennungen": {
+        "wikidata": "Q9215",
+        "gnd": "118535315",
+        "viaf": "34456780"
+      }
+    },
+    {
+      "id": "rp1gb1jde1",
+      "adresse": "https://ememen.to/stele/rp1gb1jde1/",
+      "status": "aktiv",
+      "name": {
+        "de": "Bertha von Suttner",
+        "en": "Bertha von Suttner"
+      },
+      "jahre": "1843 – 1914",
+      "kennungen": {
+        "wikidata": "Q18456",
+        "gnd": "118620126",
+        "viaf": "95160848"
+      }
+    },
+    {
+      "id": "rr981nyby4",
+      "adresse": "https://ememen.to/stele/rr981nyby4/",
+      "status": "aktiv",
+      "name": {
+        "de": "Florence Nightingale",
+        "en": "Florence Nightingale"
+      },
+      "jahre": "1820 – 1910",
+      "kennungen": {
+        "wikidata": "Q37103",
+        "gnd": "118587951",
+        "viaf": "54172695"
+      }
+    },
+    {
+      "id": "rs6ymgkm0q",
+      "adresse": "https://ememen.to/stele/rs6ymgkm0q/",
+      "status": "aktiv",
+      "name": {
+        "de": "Galileo Galilei",
+        "en": "Galileo Galilei"
+      },
+      "jahre": "1564 – 1642",
+      "kennungen": {
+        "wikidata": "Q307",
+        "gnd": "118537229",
+        "viaf": "2470550"
+      }
+    },
+    {
+      "id": "s2wvrm3qgz",
+      "adresse": "https://ememen.to/stele/s2wvrm3qgz/",
+      "status": "aktiv",
+      "name": {
+        "de": "Vincent van Gogh",
+        "en": "Vincent van Gogh"
+      },
+      "jahre": "1853 – 1890",
+      "kennungen": {
+        "wikidata": "Q5582",
+        "gnd": "118540416",
+        "viaf": "9854560"
+      }
+    },
+    {
+      "id": "sevzrtypy9",
+      "adresse": "https://ememen.to/stele/sevzrtypy9/",
+      "status": "aktiv",
+      "name": {
+        "de": "Harriet Tubman",
+        "en": "Harriet Tubman"
+      },
+      "jahre": "um 1821 – 1913",
+      "kennungen": {
+        "wikidata": "Q102870",
+        "gnd": "119004682",
+        "viaf": "43120064"
+      }
+    },
+    {
+      "id": "tz28xt1j2h",
+      "adresse": "https://ememen.to/stele/tz28xt1j2h/",
+      "status": "aktiv",
+      "name": {
+        "de": "Alexander Sergejewitsch Puschkin",
+        "en": "Alexander Pushkin"
+      },
+      "jahre": "1799 – 1837",
+      "kennungen": {
+        "wikidata": "Q7200",
+        "gnd": "118641816",
+        "viaf": "66477450"
+      }
+    },
+    {
+      "id": "v5r14bkfpn",
+      "adresse": "https://ememen.to/stele/v5r14bkfpn/",
+      "status": "aktiv",
+      "name": {
+        "de": "René Descartes",
+        "en": "René Descartes"
+      },
+      "jahre": "1596 – 1650",
+      "kennungen": {
+        "wikidata": "Q9191",
+        "gnd": "118524844",
+        "viaf": "41838958"
+      }
+    },
+    {
+      "id": "vk69afpp46",
+      "adresse": "https://ememen.to/stele/vk69afpp46/",
+      "status": "aktiv",
+      "name": {
+        "de": "Mary Wollstonecraft",
+        "en": "Mary Wollstonecraft"
+      },
+      "jahre": "1759 – 1797",
+      "kennungen": {
+        "wikidata": "Q101638",
+        "gnd": "118639285",
+        "viaf": "51697482"
+      }
+    },
+    {
+      "id": "vkfh3g9z3j",
+      "adresse": "https://ememen.to/stele/vkfh3g9z3j/",
+      "status": "aktiv",
+      "name": {
+        "de": "Louis Armstrong",
+        "en": "Louis Armstrong"
+      },
+      "jahre": "1901 – 1971",
+      "kennungen": {
+        "wikidata": "Q1779",
+        "gnd": "118504053",
+        "viaf": "195226"
+      }
+    },
+    {
+      "id": "wjx9rqf0rt",
+      "adresse": "https://ememen.to/stele/wjx9rqf0rt/",
+      "status": "aktiv",
+      "name": {
+        "de": "Su Shi",
+        "en": "Su Shi"
+      },
+      "jahre": "1037 – 1101",
+      "kennungen": {
+        "wikidata": "Q36020",
+        "gnd": "118619780",
+        "viaf": "96591338"
+      }
+    },
+    {
+      "id": "wv5kb8ba01",
+      "adresse": "https://ememen.to/stele/wv5kb8ba01/",
+      "status": "aktiv",
+      "name": {
+        "de": "Alfred Nobel",
+        "en": "Alfred Nobel"
+      },
+      "jahre": "1833 – 1896",
+      "kennungen": {
+        "wikidata": "Q23810",
+        "gnd": "118588370",
+        "viaf": "241927177"
+      }
+    },
+    {
+      "id": "wzpk9ejccj",
+      "adresse": "https://ememen.to/stele/wzpk9ejccj/",
+      "status": "aktiv",
+      "name": {
+        "de": "Friedrich Schiller",
+        "en": "Friedrich Schiller"
+      },
+      "jahre": "1759 – 1805",
+      "kennungen": {
+        "wikidata": "Q22670",
+        "gnd": "118607626",
+        "viaf": "96994450"
+      }
+    },
+    {
+      "id": "x196qx5fac",
+      "adresse": "https://ememen.to/stele/x196qx5fac/",
+      "status": "aktiv",
+      "name": {
+        "de": "Erasmus von Rotterdam",
+        "en": "Erasmus"
+      },
+      "jahre": "1466 – 1536",
+      "kennungen": {
+        "wikidata": "Q43499",
+        "gnd": "118530666",
+        "viaf": "87673996"
+      }
+    },
+    {
+      "id": "xan6z29nj6",
+      "adresse": "https://ememen.to/stele/xan6z29nj6/",
+      "status": "aktiv",
+      "name": {
+        "de": "Marie Curie",
+        "en": "Marie Curie"
+      },
+      "jahre": "1867 – 1934",
+      "kennungen": {
+        "wikidata": "Q7186",
+        "gnd": "118523023",
+        "viaf": "76353174"
+      }
+    },
+    {
+      "id": "xswpht0tyt",
+      "adresse": "https://ememen.to/stele/xswpht0tyt/",
+      "status": "aktiv",
+      "name": {
+        "de": "Ibn Chaldūn",
+        "en": "Ibn Khaldun"
+      },
+      "jahre": "1332 – 1406",
+      "kennungen": {
+        "wikidata": "Q9294",
+        "gnd": "118639773",
+        "viaf": "41841661"
+      }
+    },
+    {
+      "id": "y4bb3mdv71",
+      "adresse": "https://ememen.to/stele/y4bb3mdv71/",
+      "status": "aktiv",
+      "name": {
+        "de": "Molière",
+        "en": "Molière"
+      },
+      "jahre": "1622 – 1673",
+      "kennungen": {
+        "wikidata": "Q687",
+        "gnd": "11858331X",
+        "viaf": "2474502"
+      }
+    },
+    {
+      "id": "y4prkzst0q",
+      "adresse": "https://ememen.to/stele/y4prkzst0q/",
+      "status": "aktiv",
+      "name": {
+        "de": "Hildegard von Bingen",
+        "en": "Hildegard of Bingen"
+      },
+      "jahre": "um 1098 – 1179",
+      "kennungen": {
+        "wikidata": "Q70991",
+        "gnd": "118550993",
+        "viaf": "87772061"
+      }
+    },
+    {
+      "id": "yd4agt07qz",
+      "adresse": "https://ememen.to/stele/yd4agt07qz/",
+      "status": "aktiv",
+      "name": {
+        "de": "Käthe Kollwitz",
+        "en": "Käthe Kollwitz"
+      },
+      "jahre": "1867 – 1945",
+      "kennungen": {
+        "wikidata": "Q142472",
+        "gnd": "118564943",
+        "viaf": "19714096"
+      }
+    },
+    {
+      "id": "z8x803frx8",
+      "adresse": "https://ememen.to/stele/z8x803frx8/",
+      "status": "aktiv",
+      "name": {
+        "de": "William Shakespeare",
+        "en": "William Shakespeare"
+      },
+      "jahre": "1564 – 1616",
+      "kennungen": {
+        "wikidata": "Q692",
+        "gnd": "118613723",
+        "viaf": "96994048"
+      }
+    },
+    {
+      "id": "zyrrkf7pgj",
+      "adresse": "https://ememen.to/stele/zyrrkf7pgj/",
+      "status": "aktiv",
+      "name": {
+        "de": "Albert Einstein",
+        "en": "Albert Einstein"
+      },
+      "jahre": "1879 – 1955",
+      "kennungen": {
+        "wikidata": "Q937",
+        "gnd": "118529579",
+        "viaf": "75121530"
+      }
+    },
+    {
+      "id": "zytpedv26k",
+      "adresse": "https://ememen.to/stele/zytpedv26k/",
+      "status": "aktiv",
+      "name": {
+        "de": "Juana Inés de la Cruz",
+        "en": "Juana Inés de la Cruz"
+      },
+      "jahre": "1651 – 1695",
+      "kennungen": {
+        "wikidata": "Q183074",
+        "gnd": "118811223",
+        "viaf": "88633360"
+      }
+    }
+  ]
+}

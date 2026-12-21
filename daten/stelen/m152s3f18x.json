@@ -1,0 +1,62 @@
+{
+  "id": "m152s3f18x",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Frida Kahlo",
+    "en": "Frida Kahlo"
+  },
+  "sortiert": {
+    "de": "Kahlo, Frida",
+    "en": "Kahlo, Frida"
+  },
+  "geburtsjahr_auswahl": 1907,
+  "zeile": {
+    "de": "Malerin",
+    "en": "Painter"
+  },
+  "geboren": {
+    "zeit": "+1907-07-06T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Coyoacán",
+      "en": "Coyoacán",
+      "wikidata": "Q2597249"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1954-07-13T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Coyoacán",
+      "en": "Coyoacán",
+      "wikidata": "Q2597249"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q5588",
+    "gnd": "11855932X",
+    "viaf": "110981647"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2584472426,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Frida Kahlo, by Guillermo Kahlo (cropped).jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Frida_Kahlo,_by_Guillermo_Kahlo_(cropped).jpg",
+    "urheber": "Guillermo Kahlo",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

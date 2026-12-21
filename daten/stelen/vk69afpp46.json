@@ -1,0 +1,64 @@
+{
+  "id": "vk69afpp46",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Mary Wollstonecraft",
+    "en": "Mary Wollstonecraft"
+  },
+  "sortiert": {
+    "de": "Wollstonecraft, Mary",
+    "en": "Wollstonecraft, Mary"
+  },
+  "geburtsjahr_auswahl": 1759,
+  "zeile": {
+    "de": "Schriftstellerin und Philosophin",
+    "en": "Writer and philosopher"
+  },
+  "geboren": {
+    "zeit": "+1759-04-27T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "London",
+      "en": "London",
+      "wikidata": "Q123219",
+      "ortschaft": true
+    }
+  },
+  "gestorben": {
+    "zeit": "+1797-09-10T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "London",
+      "en": "London",
+      "wikidata": "Q149573",
+      "ortschaft": true
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q101638",
+    "gnd": "118639285",
+    "viaf": "51697482"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2581009043,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Mary Wollstonecraft by John Opie (c. 1797).jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Mary_Wollstonecraft_by_John_Opie_(c._1797).jpg",
+    "urheber": "John Opie",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

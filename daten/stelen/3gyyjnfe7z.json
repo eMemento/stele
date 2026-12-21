@@ -1,0 +1,64 @@
+{
+  "id": "3gyyjnfe7z",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Nikola Tesla",
+    "en": "Nikola Tesla"
+  },
+  "sortiert": {
+    "de": "Tesla, Nikola",
+    "en": "Tesla, Nikola"
+  },
+  "geburtsjahr_auswahl": 1856,
+  "zeile": {
+    "de": "Erfinder und Ingenieur",
+    "en": "Inventor and engineer"
+  },
+  "geboren": {
+    "zeit": "+1856-07-10T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Smiljan",
+      "en": "Smiljan",
+      "wikidata": "Q16114046",
+      "ortschaft": true
+    }
+  },
+  "gestorben": {
+    "zeit": "+1943-01-07T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "New York City",
+      "en": "New York City",
+      "wikidata": "Q3066336",
+      "ortschaft": true
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q9036",
+    "gnd": "119219166",
+    "viaf": "70194046"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2583465214,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Tesla circa 1890.jpeg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Tesla_circa_1890.jpeg",
+    "urheber": "Napoleon Sarony",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

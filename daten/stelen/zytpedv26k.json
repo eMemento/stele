@@ -1,0 +1,62 @@
+{
+  "id": "zytpedv26k",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Juana Inés de la Cruz",
+    "en": "Juana Inés de la Cruz"
+  },
+  "sortiert": {
+    "de": "Juana Inés de la Cruz",
+    "en": "Juana Inés de la Cruz"
+  },
+  "geburtsjahr_auswahl": 1648,
+  "zeile": {
+    "de": "Dichterin und Gelehrte",
+    "en": "Poet and scholar"
+  },
+  "geboren": {
+    "zeit": "+1651-11-12T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Nepantla de Sor Juana Inés de la Cruz",
+      "en": "Nepantla de Sor Juana Inés de la Cruz",
+      "wikidata": "Q3947701"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1695-04-17T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Mexiko-Stadt",
+      "en": "Mexico City",
+      "wikidata": "Q1489"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q183074",
+    "gnd": "118811223",
+    "viaf": "88633360"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2576255754,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Sor Juana Inés de la Cruz, 1732 - Fray Miguel de Herrera.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Sor_Juana_In%C3%A9s_de_la_Cruz,_1732_-_Fray_Miguel_de_Herrera.jpg",
+    "urheber": "Fray Miguel de Herrera",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

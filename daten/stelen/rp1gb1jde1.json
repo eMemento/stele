@@ -1,0 +1,62 @@
+{
+  "id": "rp1gb1jde1",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Bertha von Suttner",
+    "en": "Bertha von Suttner"
+  },
+  "sortiert": {
+    "de": "Suttner, Bertha von",
+    "en": "Suttner, Bertha von"
+  },
+  "geburtsjahr_auswahl": 1843,
+  "zeile": {
+    "de": "Schriftstellerin und Pazifistin",
+    "en": "Writer and pacifist"
+  },
+  "geboren": {
+    "zeit": "+1843-06-09T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Prag",
+      "en": "Prague",
+      "wikidata": "Q1085"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1914-06-21T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Wien",
+      "en": "Vienna",
+      "wikidata": "Q1741"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q18456",
+    "gnd": "118620126",
+    "viaf": "95160848"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2585119227,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Bertha von Suttner nobel.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Bertha_von_Suttner_nobel.jpg",
+    "urheber": "Unknown author Unknown author",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

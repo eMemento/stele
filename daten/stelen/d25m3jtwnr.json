@@ -1,0 +1,62 @@
+{
+  "id": "d25m3jtwnr",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Emily Dickinson",
+    "en": "Emily Dickinson"
+  },
+  "sortiert": {
+    "de": "Dickinson, Emily",
+    "en": "Dickinson, Emily"
+  },
+  "geburtsjahr_auswahl": 1830,
+  "zeile": {
+    "de": "Dichterin",
+    "en": "Poet"
+  },
+  "geboren": {
+    "zeit": "+1830-12-10T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Amherst",
+      "en": "Amherst",
+      "wikidata": "Q49164"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1886-05-15T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Amherst",
+      "en": "Amherst",
+      "wikidata": "Q49164"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q4441",
+    "gnd": "118525255",
+    "viaf": "31995584"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2584475017,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Emily Dickinson daguerreotype (Restored, cropped, blown up, sepia).jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Emily_Dickinson_daguerreotype_(Restored,_cropped,_blown_up,_sepia).jpg",
+    "urheber": "Unknown author Unknown author",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

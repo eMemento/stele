@@ -1,0 +1,62 @@
+{
+  "id": "cdqe2ng3g4",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Lise Meitner",
+    "en": "Lise Meitner"
+  },
+  "sortiert": {
+    "de": "Meitner, Lise",
+    "en": "Meitner, Lise"
+  },
+  "geburtsjahr_auswahl": 1878,
+  "zeile": {
+    "de": "Physikerin",
+    "en": "Physicist"
+  },
+  "geboren": {
+    "zeit": "+1878-11-07T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Wien",
+      "en": "Vienna",
+      "wikidata": "Q1741"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1968-10-27T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Cambridge",
+      "en": "Cambridge",
+      "wikidata": "Q350"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q56189",
+    "gnd": "118580477",
+    "viaf": "64160163"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2584389195,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Lise Meitner (1878-1968), lecturing at Catholic University, Washington, D.C., 1946.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Lise_Meitner_(1878-1968),_lecturing_at_Catholic_University,_Washington,_D.C.,_1946.jpg",
+    "urheber": "Smithsonian Institution",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

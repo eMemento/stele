@@ -1,0 +1,62 @@
+{
+  "id": "fved3hqtxj",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Li Qingzhao",
+    "en": "Li Qingzhao"
+  },
+  "sortiert": {
+    "de": "Li Qingzhao",
+    "en": "Li Qingzhao"
+  },
+  "geburtsjahr_auswahl": 1084,
+  "zeile": {
+    "de": "Dichterin",
+    "en": "Poet"
+  },
+  "geboren": {
+    "zeit": "+1084-03-19T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "julianisch",
+    "um": false,
+    "ort": {
+      "de": "Zhangqiu",
+      "en": "Zhangqiu District",
+      "wikidata": "Q197392"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1155-05-19T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "julianisch",
+    "um": false,
+    "ort": {
+      "de": "Hangzhou",
+      "en": "Hangzhou",
+      "wikidata": "Q4970"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q464470",
+    "gnd": "118978195",
+    "viaf": "73832575"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2584575656,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Li Qingzhao statue.JPG",
+    "seite": "https://commons.wikimedia.org/wiki/File:Li_Qingzhao_statue.JPG",
+    "urheber": "Gisling",
+    "lizenz": "CC BY 3.0",
+    "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+    "gemeinfrei": false,
+    "abgerufen": "2026-12-21"
+  }
+}

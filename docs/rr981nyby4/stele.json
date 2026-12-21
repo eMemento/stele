@@ -1,0 +1,63 @@
+{
+  "adresse": "https://ememen.to/stele/rr981nyby4/",
+  "id": "rr981nyby4",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Florence Nightingale",
+    "en": "Florence Nightingale"
+  },
+  "sortiert": {
+    "de": "Nightingale, Florence",
+    "en": "Nightingale, Florence"
+  },
+  "geburtsjahr_auswahl": 1820,
+  "zeile": {
+    "de": "Krankenpflegerin und Statistikerin",
+    "en": "Nurse and statistician"
+  },
+  "geboren": {
+    "zeit": "+1820-05-12T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Florenz",
+      "en": "Florence",
+      "wikidata": "Q2044"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1910-08-13T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "London",
+      "en": "London",
+      "wikidata": "Q84"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q37103",
+    "gnd": "118587951",
+    "viaf": "54172695"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2580214686,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Florence Nightingale (H Hering NPG x82368).jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Florence_Nightingale_(H_Hering_NPG_x82368).jpg",
+    "urheber": "Henry Hering (1814-1893)",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

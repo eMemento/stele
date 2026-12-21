@@ -1,0 +1,63 @@
+{
+  "adresse": "https://ememen.to/stele/1qr956dxm3/",
+  "id": "1qr956dxm3",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Wolfgang Amadeus Mozart",
+    "en": "Wolfgang Amadeus Mozart"
+  },
+  "sortiert": {
+    "de": "Mozart, Wolfgang Amadeus",
+    "en": "Mozart, Wolfgang Amadeus"
+  },
+  "geburtsjahr_auswahl": 1756,
+  "zeile": {
+    "de": "Komponist",
+    "en": "Composer"
+  },
+  "geboren": {
+    "zeit": "+1756-01-27T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Salzburg",
+      "en": "Salzburg",
+      "wikidata": "Q34713"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1791-12-05T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Wien",
+      "en": "Vienna",
+      "wikidata": "Q1741"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q254",
+    "gnd": "118584596",
+    "viaf": "32197206"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2583140942,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Wolfgang-amadeus-mozart 1.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Wolfgang-amadeus-mozart_1.jpg",
+    "urheber": "Barbara Krafft",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

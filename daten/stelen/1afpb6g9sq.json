@@ -1,0 +1,62 @@
+{
+  "id": "1afpb6g9sq",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Frederick Douglass",
+    "en": "Frederick Douglass"
+  },
+  "sortiert": {
+    "de": "Douglass, Frederick",
+    "en": "Douglass, Frederick"
+  },
+  "geburtsjahr_auswahl": 1818,
+  "zeile": {
+    "de": "Schriftsteller und Abolitionist",
+    "en": "Writer and abolitionist"
+  },
+  "geboren": {
+    "zeit": "+1818-02-14T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Cordova",
+      "en": "Cordova",
+      "wikidata": "Q753682"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1895-02-20T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Washington, D.C.",
+      "en": "Washington, D.C.",
+      "wikidata": "Q61"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q215562",
+    "gnd": "118527096",
+    "viaf": "10088"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2580710736,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Frederick Douglass as a younger man.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Frederick_Douglass_as_a_younger_man.jpg",
+    "urheber": "Engraved by J.C. Buttre from a daguerreotype.",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

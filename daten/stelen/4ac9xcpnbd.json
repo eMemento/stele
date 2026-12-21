@@ -1,0 +1,62 @@
+{
+  "id": "4ac9xcpnbd",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Alexander von Humboldt",
+    "en": "Alexander von Humboldt"
+  },
+  "sortiert": {
+    "de": "Humboldt, Alexander von",
+    "en": "Humboldt, Alexander von"
+  },
+  "geburtsjahr_auswahl": 1769,
+  "zeile": {
+    "de": "Naturforscher und Forschungsreisender",
+    "en": "Naturalist and explorer"
+  },
+  "geboren": {
+    "zeit": "+1769-09-14T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Berlin",
+      "en": "Berlin",
+      "wikidata": "Q64"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1859-05-06T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Berlin",
+      "en": "Berlin",
+      "wikidata": "Q64"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q6694",
+    "gnd": "118554700",
+    "viaf": "95193235"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2584874471,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Stieler, Joseph Karl - Alexander von Humboldt - 1843.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Stieler,_Joseph_Karl_-_Alexander_von_Humboldt_-_1843.jpg",
+    "urheber": "Joseph Karl Stieler",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

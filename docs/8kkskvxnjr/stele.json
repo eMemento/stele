@@ -1,0 +1,63 @@
+{
+  "adresse": "https://ememen.to/stele/8kkskvxnjr/",
+  "id": "8kkskvxnjr",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Victor Hugo",
+    "en": "Victor Hugo"
+  },
+  "sortiert": {
+    "de": "Hugo, Victor",
+    "en": "Hugo, Victor"
+  },
+  "geburtsjahr_auswahl": 1802,
+  "zeile": {
+    "de": "Schriftsteller und Dichter",
+    "en": "Writer and poet"
+  },
+  "geboren": {
+    "zeit": "+1802-02-26T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Besançon",
+      "en": "Besançon",
+      "wikidata": "Q37776"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1885-05-22T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Paris",
+      "en": "Paris",
+      "wikidata": "Q90"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q535",
+    "gnd": "118554654",
+    "viaf": "9847974"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2584305439,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Victor Hugo by Étienne Carjat 1876 - full.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg",
+    "urheber": "Étienne Carjat",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

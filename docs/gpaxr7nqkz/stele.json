@@ -1,0 +1,64 @@
+{
+  "adresse": "https://ememen.to/stele/gpaxr7nqkz/",
+  "id": "gpaxr7nqkz",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Pablo Picasso",
+    "en": "Pablo Picasso"
+  },
+  "sortiert": {
+    "de": "Picasso, Pablo",
+    "en": "Picasso, Pablo"
+  },
+  "geburtsjahr_auswahl": 1881,
+  "zeile": {
+    "de": "Maler und Bildhauer",
+    "en": "Painter and sculptor"
+  },
+  "geboren": {
+    "zeit": "+1881-10-25T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Málaga",
+      "en": "Málaga",
+      "wikidata": "Q8851"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1973-04-08T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Mougins",
+      "en": "Mougins",
+      "wikidata": "Q28528515",
+      "ortschaft": true
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q5593",
+    "gnd": "118594206",
+    "viaf": "15873"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2584977067,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Pablo picasso 1.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Pablo_picasso_1.jpg",
+    "urheber": "Argentina. Revista Vea y Lea",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

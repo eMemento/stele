@@ -1,0 +1,62 @@
+{
+  "id": "v5r14bkfpn",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "René Descartes",
+    "en": "René Descartes"
+  },
+  "sortiert": {
+    "de": "Descartes, René",
+    "en": "Descartes, René"
+  },
+  "geburtsjahr_auswahl": 1596,
+  "zeile": {
+    "de": "Philosoph und Mathematiker",
+    "en": "Philosopher and mathematician"
+  },
+  "geboren": {
+    "zeit": "+1596-03-31T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Descartes",
+      "en": "Descartes",
+      "wikidata": "Q320299"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1650-02-11T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Stockholm",
+      "en": "Stockholm",
+      "wikidata": "Q1754"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q9191",
+    "gnd": "118524844",
+    "viaf": "41838958"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2582830120,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Frans Hals - Portret van René Descartes.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Frans_Hals_-_Portret_van_Ren%C3%A9_Descartes.jpg",
+    "urheber": "After Frans Hals",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

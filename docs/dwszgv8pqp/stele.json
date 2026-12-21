@@ -1,0 +1,65 @@
+{
+  "adresse": "https://ememen.to/stele/dwszgv8pqp/",
+  "id": "dwszgv8pqp",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Charles Dickens",
+    "en": "Charles Dickens"
+  },
+  "sortiert": {
+    "de": "Dickens, Charles",
+    "en": "Dickens, Charles"
+  },
+  "geburtsjahr_auswahl": 1812,
+  "zeile": {
+    "de": "Schriftsteller",
+    "en": "Novelist"
+  },
+  "geboren": {
+    "zeit": "+1812-02-07T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Portsmouth",
+      "en": "Portsmouth",
+      "wikidata": "Q1803681",
+      "ortschaft": true
+    }
+  },
+  "gestorben": {
+    "zeit": "+1870-06-09T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Higham",
+      "en": "Higham",
+      "wikidata": "Q5516441",
+      "ortschaft": true
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q5686",
+    "gnd": "118525239",
+    "viaf": "88666393"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2584331967,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Dickens Gurney head.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Dickens_Gurney_head.jpg",
+    "urheber": "Jeremiah Gurney",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

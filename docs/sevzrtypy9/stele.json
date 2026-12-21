@@ -1,0 +1,63 @@
+{
+  "adresse": "https://ememen.to/stele/sevzrtypy9/",
+  "id": "sevzrtypy9",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Harriet Tubman",
+    "en": "Harriet Tubman"
+  },
+  "sortiert": {
+    "de": "Tubman, Harriet",
+    "en": "Tubman, Harriet"
+  },
+  "geburtsjahr_auswahl": 1822,
+  "zeile": {
+    "de": "Fluchthelferin und Abolitionistin",
+    "en": "Abolitionist and rescuer of enslaved people"
+  },
+  "geboren": {
+    "zeit": "+1821-00-00T00:00:00Z",
+    "genauigkeit": 9,
+    "kalender": "gregorianisch",
+    "um": true,
+    "ort": {
+      "de": "Dorchester County",
+      "en": "Dorchester County",
+      "wikidata": "Q501263"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1913-03-10T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Auburn",
+      "en": "Auburn",
+      "wikidata": "Q225519"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q102870",
+    "gnd": "119004682",
+    "viaf": "43120064"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2583850808,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Harriet Tubman (circa 1885).jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Harriet_Tubman_(circa_1885).jpg",
+    "urheber": "Horatio Seymour Squyer",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

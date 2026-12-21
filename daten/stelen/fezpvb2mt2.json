@@ -1,0 +1,62 @@
+{
+  "id": "fezpvb2mt2",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Voltaire",
+    "en": "Voltaire"
+  },
+  "sortiert": {
+    "de": "Voltaire",
+    "en": "Voltaire"
+  },
+  "geburtsjahr_auswahl": 1694,
+  "zeile": {
+    "de": "Philosoph und Schriftsteller",
+    "en": "Philosopher and writer"
+  },
+  "geboren": {
+    "zeit": "+1694-11-21T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Paris",
+      "en": "Paris",
+      "wikidata": "Q90"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1778-05-30T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Paris",
+      "en": "Paris",
+      "wikidata": "Q90"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q9068",
+    "gnd": "118627813",
+    "viaf": "36925746"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2584641485,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Nicolas de Largillière - Portrait de Voltaire (1694-1778) en 1718 - P208 - musée Carnavalet - 5 (cropped).jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Nicolas_de_Largilli%C3%A8re_-_Portrait_de_Voltaire_(1694-1778)_en_1718_-_P208_-_mus%C3%A9e_Carnavalet_-_5_(cropped).jpg",
+    "urheber": "Nicolas de Largillière",
+    "lizenz": "CC0",
+    "lizenz_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

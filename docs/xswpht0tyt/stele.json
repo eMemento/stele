@@ -1,0 +1,63 @@
+{
+  "adresse": "https://ememen.to/stele/xswpht0tyt/",
+  "id": "xswpht0tyt",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Ibn Chaldūn",
+    "en": "Ibn Khaldun"
+  },
+  "sortiert": {
+    "de": "Ibn Chaldun",
+    "en": "Ibn Khaldun"
+  },
+  "geburtsjahr_auswahl": 1332,
+  "zeile": {
+    "de": "Historiker und Gelehrter",
+    "en": "Historian and scholar"
+  },
+  "geboren": {
+    "zeit": "+1332-05-27T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "julianisch",
+    "um": false,
+    "ort": {
+      "de": "Tunis",
+      "en": "Tunis",
+      "wikidata": "Q3572"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1406-03-17T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "julianisch",
+    "um": false,
+    "ort": {
+      "de": "Kairo",
+      "en": "Cairo",
+      "wikidata": "Q85"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q9294",
+    "gnd": "118639773",
+    "viaf": "41841661"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2583934767,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Bust of Ibn Khaldun (Casbah of Bejaia, Algeria).jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Bust_of_Ibn_Khaldun_(Casbah_of_Bejaia,_Algeria).jpg",
+    "urheber": "Reda Kerbush",
+    "lizenz": "CC BY-SA 4.0",
+    "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "gemeinfrei": false,
+    "abgerufen": "2026-12-21"
+  }
+}

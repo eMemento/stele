@@ -1,0 +1,63 @@
+{
+  "id": "6byvtn089g",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Franz Kafka",
+    "en": "Franz Kafka"
+  },
+  "sortiert": {
+    "de": "Kafka, Franz",
+    "en": "Kafka, Franz"
+  },
+  "geburtsjahr_auswahl": 1883,
+  "zeile": {
+    "de": "Schriftsteller",
+    "en": "Writer"
+  },
+  "geboren": {
+    "zeit": "+1883-07-03T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Prag",
+      "en": "Prague",
+      "wikidata": "Q1085"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1924-06-03T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Kierling",
+      "en": "Kierling",
+      "wikidata": "Q38018317",
+      "ortschaft": true
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q905",
+    "gnd": "118559230",
+    "viaf": "56611857"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2583809681,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Franz Kafka, 1923.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Franz_Kafka,_1923.jpg",
+    "urheber": "Unknown photographer",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

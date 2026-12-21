@@ -1,0 +1,62 @@
+{
+  "id": "cmaw82jkzw",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Dmitri Iwanowitsch Mendelejew",
+    "en": "Dmitri Mendeleev"
+  },
+  "sortiert": {
+    "de": "Mendelejew, Dmitri",
+    "en": "Mendeleev, Dmitri"
+  },
+  "geburtsjahr_auswahl": 1834,
+  "zeile": {
+    "de": "Chemiker",
+    "en": "Chemist"
+  },
+  "geboren": {
+    "zeit": "+1834-01-27T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "julianisch",
+    "um": false,
+    "ort": {
+      "de": "Tobolsk",
+      "en": "Tobolsk",
+      "wikidata": "Q168782"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1907-01-20T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "julianisch",
+    "um": false,
+    "ort": {
+      "de": "Sankt Petersburg",
+      "en": "Saint Petersburg",
+      "wikidata": "Q656"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q9106",
+    "gnd": "118641069",
+    "viaf": "71528062"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2583467810,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Dmitri Mendeleev.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Dmitri_Mendeleev.jpg",
+    "urheber": "Original: Unknown author Unknown author Upload: Germansociety2014",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "adresse": "https://ememen.to/stele/xan6z29nj6/",
+  "id": "xan6z29nj6",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Marie Curie",
+    "en": "Marie Curie"
+  },
+  "sortiert": {
+    "de": "Curie, Marie",
+    "en": "Curie, Marie"
+  },
+  "geburtsjahr_auswahl": 1867,
+  "zeile": {
+    "de": "Physikerin und Chemikerin",
+    "en": "Physicist and chemist"
+  },
+  "geboren": {
+    "zeit": "+1867-11-07T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Warschau",
+      "en": "Warsaw",
+      "wikidata": "Q270"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1934-07-04T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Passy",
+      "en": "Passy",
+      "wikidata": "Q2364887",
+      "ortschaft": true
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q7186",
+    "gnd": "118523023",
+    "viaf": "76353174"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2582386119,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Marie Curie (1900) (cropped).jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Marie_Curie_(1900)_(cropped).jpg",
+    "urheber": "Unknown author Unknown author",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

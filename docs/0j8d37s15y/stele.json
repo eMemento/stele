@@ -1,0 +1,63 @@
+{
+  "adresse": "https://ememen.to/stele/0j8d37s15y/",
+  "id": "0j8d37s15y",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Clara Schumann",
+    "en": "Clara Schumann"
+  },
+  "sortiert": {
+    "de": "Schumann, Clara",
+    "en": "Schumann, Clara"
+  },
+  "geburtsjahr_auswahl": 1819,
+  "zeile": {
+    "de": "Pianistin und Komponistin",
+    "en": "Pianist and composer"
+  },
+  "geboren": {
+    "zeit": "+1819-09-13T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Leipzig",
+      "en": "Leipzig",
+      "wikidata": "Q2079"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1896-05-20T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Frankfurt am Main",
+      "en": "Frankfurt",
+      "wikidata": "Q1794"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q132232",
+    "gnd": "11861164X",
+    "viaf": "44499359"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2584377283,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Franz Hanfstaengl - Clara Schumann (1857).jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Franz_Hanfstaengl_-_Clara_Schumann_(1857).jpg",
+    "urheber": "Franz Hanfstaengl",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

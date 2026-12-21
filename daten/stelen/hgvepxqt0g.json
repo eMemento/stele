@@ -1,0 +1,64 @@
+{
+  "id": "hgvepxqt0g",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Abraham Lincoln",
+    "en": "Abraham Lincoln"
+  },
+  "sortiert": {
+    "de": "Lincoln, Abraham",
+    "en": "Lincoln, Abraham"
+  },
+  "geburtsjahr_auswahl": 1809,
+  "zeile": {
+    "de": "Präsident der Vereinigten Staaten",
+    "en": "President of the United States"
+  },
+  "geboren": {
+    "zeit": "+1809-02-12T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Hodgenville",
+      "en": "Hodgenville",
+      "wikidata": "Q113363481",
+      "ortschaft": true
+    }
+  },
+  "gestorben": {
+    "zeit": "+1865-04-15T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Washington, D.C.",
+      "en": "Washington, D.C.",
+      "wikidata": "Q4799733",
+      "ortschaft": true
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q91",
+    "gnd": "11857308X",
+    "viaf": "76349832"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2583294973,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Abraham Lincoln O-77 matte collodion print.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg",
+    "urheber": "Alexander Gardner",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

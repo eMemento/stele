@@ -1,0 +1,64 @@
+{
+  "adresse": "https://ememen.to/stele/hhg91vr245/",
+  "id": "hhg91vr245",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Carl von Linné",
+    "en": "Carl Linnaeus"
+  },
+  "sortiert": {
+    "de": "Linné, Carl von",
+    "en": "Linnaeus, Carl"
+  },
+  "geburtsjahr_auswahl": 1707,
+  "zeile": {
+    "de": "Botaniker und Arzt",
+    "en": "Botanist and physician"
+  },
+  "geboren": {
+    "zeit": "+1707-05-23T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Råshult",
+      "en": "Råshult",
+      "wikidata": "Q927776"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1778-01-10T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Uppsala",
+      "en": "Uppsala",
+      "wikidata": "Q1669062",
+      "ortschaft": true
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q1043",
+    "gnd": "118573349",
+    "viaf": "34594730"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2584507913,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Carl von Linné.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Carl_von_Linn%C3%A9.jpg",
+    "urheber": "Alexander Roslin",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

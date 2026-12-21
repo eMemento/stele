@@ -1,0 +1,63 @@
+{
+  "id": "wv5kb8ba01",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Alfred Nobel",
+    "en": "Alfred Nobel"
+  },
+  "sortiert": {
+    "de": "Nobel, Alfred",
+    "en": "Nobel, Alfred"
+  },
+  "geburtsjahr_auswahl": 1833,
+  "zeile": {
+    "de": "Chemiker und Stifter der Nobelpreise",
+    "en": "Chemist, founder of the Nobel Prizes"
+  },
+  "geboren": {
+    "zeit": "+1833-10-21T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Stockholm",
+      "en": "Stockholm",
+      "wikidata": "Q54006791",
+      "ortschaft": true
+    }
+  },
+  "gestorben": {
+    "zeit": "+1896-12-10T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Sanremo",
+      "en": "Sanremo",
+      "wikidata": "Q33962"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q23810",
+    "gnd": "118588370",
+    "viaf": "241927177"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2584480845,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "AlfredNobel2.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:AlfredNobel2.jpg",
+    "urheber": "Unknown author Unknown author",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

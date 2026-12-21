@@ -1,0 +1,63 @@
+{
+  "adresse": "https://ememen.to/stele/yd4agt07qz/",
+  "id": "yd4agt07qz",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Käthe Kollwitz",
+    "en": "Käthe Kollwitz"
+  },
+  "sortiert": {
+    "de": "Kollwitz, Käthe",
+    "en": "Kollwitz, Käthe"
+  },
+  "geburtsjahr_auswahl": 1867,
+  "zeile": {
+    "de": "Grafikerin und Bildhauerin",
+    "en": "Printmaker and sculptor"
+  },
+  "geboren": {
+    "zeit": "+1867-07-08T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Königsberg",
+      "en": "Königsberg",
+      "wikidata": "Q4120832"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1945-04-22T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Moritzburg",
+      "en": "Moritzburg",
+      "wikidata": "Q8742"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q142472",
+    "gnd": "118564943",
+    "viaf": "19714096"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2584638349,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Käthe Kollwitz by Hugo Erfurth, 1927.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:K%C3%A4the_Kollwitz_by_Hugo_Erfurth,_1927.jpg",
+    "urheber": "Hugo Erfurth",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "adresse": "https://ememen.to/stele/gzgf5zj46m/",
+  "id": "gzgf5zj46m",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Mansa Musa",
+    "en": "Mansa Musa"
+  },
+  "sortiert": {
+    "de": "Mansa Musa",
+    "en": "Mansa Musa"
+  },
+  "geburtsjahr_auswahl": 1280,
+  "zeile": {
+    "de": "Herrscher des Malireichs",
+    "en": "Ruler of the Mali Empire"
+  },
+  "geboren": {
+    "zeit": "+1280-00-00T00:00:00Z",
+    "genauigkeit": 9,
+    "kalender": "julianisch",
+    "um": true,
+    "ort": {
+      "de": "Malireich",
+      "en": "Mali Empire",
+      "wikidata": "Q184536"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1337-01-01T00:00:00Z",
+    "genauigkeit": 9,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": null
+  },
+  "kennungen": {
+    "wikidata": "Q309333",
+    "gnd": "1202811159",
+    "viaf": "1733517"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2570271228,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Kanga Moussa Atlas Catalan.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Kanga_Moussa_Atlas_Catalan.jpg",
+    "urheber": "Cresques Abraham",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

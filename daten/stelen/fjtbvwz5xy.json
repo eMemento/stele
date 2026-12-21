@@ -1,0 +1,62 @@
+{
+  "id": "fjtbvwz5xy",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Gottfried Wilhelm Leibniz",
+    "en": "Gottfried Wilhelm Leibniz"
+  },
+  "sortiert": {
+    "de": "Leibniz, Gottfried Wilhelm",
+    "en": "Leibniz, Gottfried Wilhelm"
+  },
+  "geburtsjahr_auswahl": 1646,
+  "zeile": {
+    "de": "Philosoph und Mathematiker",
+    "en": "Philosopher and mathematician"
+  },
+  "geboren": {
+    "zeit": "+1646-06-21T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "julianisch",
+    "um": false,
+    "ort": {
+      "de": "Leipzig",
+      "en": "Leipzig",
+      "wikidata": "Q2079"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1716-11-14T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Hannover",
+      "en": "Hanover",
+      "wikidata": "Q1715"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q9047",
+    "gnd": "118571249",
+    "viaf": "9849392"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2584874189,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Christoph Bernhard Francke - Bildnis des Philosophen Leibniz (ca. 1695).jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Christoph_Bernhard_Francke_-_Bildnis_des_Philosophen_Leibniz_(ca._1695).jpg",
+    "urheber": "Christoph Bernhard Francke",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

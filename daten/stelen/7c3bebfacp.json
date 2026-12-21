@@ -1,0 +1,62 @@
+{
+  "id": "7c3bebfacp",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Benjamin Franklin",
+    "en": "Benjamin Franklin"
+  },
+  "sortiert": {
+    "de": "Franklin, Benjamin",
+    "en": "Franklin, Benjamin"
+  },
+  "geburtsjahr_auswahl": 1706,
+  "zeile": {
+    "de": "Staatsmann, Verleger und Naturforscher",
+    "en": "Statesman, publisher and scientist"
+  },
+  "geboren": {
+    "zeit": "+1706-01-17T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Boston",
+      "en": "Boston",
+      "wikidata": "Q100"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1790-04-17T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Philadelphia",
+      "en": "Philadelphia",
+      "wikidata": "Q1345"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q34969",
+    "gnd": "118534912",
+    "viaf": "56609913"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2585019060,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Joseph Siffrein Duplessis - Benjamin Franklin - Google Art Project.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg",
+    "urheber": "Joseph-Siffred Duplessis",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

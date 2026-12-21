@@ -1,0 +1,62 @@
+{
+  "id": "0tcg302e76",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Claude Monet",
+    "en": "Claude Monet"
+  },
+  "sortiert": {
+    "de": "Monet, Claude",
+    "en": "Monet, Claude"
+  },
+  "geburtsjahr_auswahl": 1840,
+  "zeile": {
+    "de": "Maler des Impressionismus",
+    "en": "Impressionist painter"
+  },
+  "geboren": {
+    "zeit": "+1840-11-14T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Paris",
+      "en": "Paris",
+      "wikidata": "Q90"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1926-12-05T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Giverny",
+      "en": "Giverny",
+      "wikidata": "Q165061"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q296",
+    "gnd": "11858345X",
+    "viaf": "24605513"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2584439575,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Claude Monet 1899 Nadar crop.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Claude_Monet_1899_Nadar_crop.jpg",
+    "urheber": "Nadar",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

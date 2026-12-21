@@ -1,0 +1,64 @@
+{
+  "adresse": "https://ememen.to/stele/4zxzhqjep9/",
+  "id": "4zxzhqjep9",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Martin Luther King",
+    "en": "Martin Luther King Jr."
+  },
+  "sortiert": {
+    "de": "King, Martin Luther",
+    "en": "King, Martin Luther, Jr."
+  },
+  "geburtsjahr_auswahl": 1929,
+  "zeile": {
+    "de": "Pastor und Bürgerrechtler",
+    "en": "Minister and civil rights leader"
+  },
+  "geboren": {
+    "zeit": "+1929-01-15T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Atlanta",
+      "en": "Atlanta",
+      "wikidata": "Q23556"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1968-04-04T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Memphis",
+      "en": "Memphis",
+      "wikidata": "Q7589189",
+      "ortschaft": true
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q8027",
+    "gnd": "118562215",
+    "viaf": "100170140"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2584079073,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "The Rev. Dr. Martin Luther King Jr. Color Portrait (high quality).jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:The_Rev._Dr._Martin_Luther_King_Jr._Color_Portrait_(high_quality).jpg",
+    "urheber": "Associated Press",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

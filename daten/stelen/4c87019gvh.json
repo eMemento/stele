@@ -1,0 +1,63 @@
+{
+  "id": "4c87019gvh",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Leonardo da Vinci",
+    "en": "Leonardo da Vinci"
+  },
+  "sortiert": {
+    "de": "Leonardo da Vinci",
+    "en": "Leonardo da Vinci"
+  },
+  "geburtsjahr_auswahl": 1452,
+  "zeile": {
+    "de": "Maler, Erfinder und Naturforscher",
+    "en": "Painter, inventor and natural philosopher"
+  },
+  "geboren": {
+    "zeit": "+1452-04-15T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "julianisch",
+    "um": false,
+    "ort": {
+      "de": "Anchiano",
+      "en": "Anchiano",
+      "wikidata": "Q154184"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1519-05-02T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "julianisch",
+    "um": false,
+    "ort": {
+      "de": "Amboise",
+      "en": "Amboise",
+      "wikidata": "Q1122731",
+      "ortschaft": true
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q762",
+    "gnd": "118640445",
+    "viaf": "24604287"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2584210339,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Francesco Melzi - Portrait of Leonardo.png",
+    "seite": "https://commons.wikimedia.org/wiki/File:Francesco_Melzi_-_Portrait_of_Leonardo.png",
+    "urheber": "Attributed to Francesco Melzi",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

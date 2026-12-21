@@ -1,0 +1,62 @@
+{
+  "id": "c5d8skpn50",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Virginia Woolf",
+    "en": "Virginia Woolf"
+  },
+  "sortiert": {
+    "de": "Woolf, Virginia",
+    "en": "Woolf, Virginia"
+  },
+  "geburtsjahr_auswahl": 1882,
+  "zeile": {
+    "de": "Schriftstellerin",
+    "en": "Writer"
+  },
+  "geboren": {
+    "zeit": "+1882-01-25T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "London",
+      "en": "London",
+      "wikidata": "Q84"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1941-03-28T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Lewes",
+      "en": "Lewes",
+      "wikidata": "Q246884"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q40909",
+    "gnd": "118635174",
+    "viaf": "39385478"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2585079089,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Virginia Woolf 1927.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Virginia_Woolf_1927.jpg",
+    "urheber": "Unknown author Unknown author",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

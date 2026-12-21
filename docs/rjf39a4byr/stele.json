@@ -1,0 +1,63 @@
+{
+  "adresse": "https://ememen.to/stele/rjf39a4byr/",
+  "id": "rjf39a4byr",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Sigmund Freud",
+    "en": "Sigmund Freud"
+  },
+  "sortiert": {
+    "de": "Freud, Sigmund",
+    "en": "Freud, Sigmund"
+  },
+  "geburtsjahr_auswahl": 1856,
+  "zeile": {
+    "de": "Begründer der Psychoanalyse",
+    "en": "Founder of psychoanalysis"
+  },
+  "geboren": {
+    "zeit": "+1856-05-06T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Příbor",
+      "en": "Příbor",
+      "wikidata": "Q654019"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1939-09-23T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "London",
+      "en": "London",
+      "wikidata": "Q84"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q9215",
+    "gnd": "118535315",
+    "viaf": "34456780"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2583528134,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Sigmund Freud, by Max Halberstadt (cropped).jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Sigmund_Freud,_by_Max_Halberstadt_(cropped).jpg",
+    "urheber": "Max Halberstadt",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}

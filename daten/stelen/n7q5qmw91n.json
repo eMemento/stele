@@ -1,0 +1,62 @@
+{
+  "id": "n7q5qmw91n",
+  "status": "aktiv",
+  "angelegt": "2026-12-20",
+  "art": "beispiel",
+  "name": {
+    "de": "Rembrandt van Rijn",
+    "en": "Rembrandt"
+  },
+  "sortiert": {
+    "de": "Rembrandt",
+    "en": "Rembrandt"
+  },
+  "geburtsjahr_auswahl": 1606,
+  "zeile": {
+    "de": "Maler und Radierer",
+    "en": "Painter and etcher"
+  },
+  "geboren": {
+    "zeit": "+1606-07-15T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Leiden",
+      "en": "Leiden",
+      "wikidata": "Q43631"
+    }
+  },
+  "gestorben": {
+    "zeit": "+1669-10-04T00:00:00Z",
+    "genauigkeit": 11,
+    "kalender": "gregorianisch",
+    "um": false,
+    "ort": {
+      "de": "Amsterdam",
+      "en": "Amsterdam",
+      "wikidata": "Q727"
+    }
+  },
+  "kennungen": {
+    "wikidata": "Q5598",
+    "gnd": "11859964X",
+    "viaf": "64013650"
+  },
+  "quelle": {
+    "name": "Wikidata",
+    "lizenz": "CC0-1.0",
+    "revision": 2584915154,
+    "abgerufen": "2026-12-20"
+  },
+  "bild": {
+    "datei": "bild.jpg",
+    "commons": "Rembrandt van Rijn - Self-Portrait - Google Art Project.jpg",
+    "seite": "https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg",
+    "urheber": "Rembrandt",
+    "lizenz": "Public domain",
+    "lizenz_url": null,
+    "gemeinfrei": true,
+    "abgerufen": "2026-12-21"
+  }
+}
